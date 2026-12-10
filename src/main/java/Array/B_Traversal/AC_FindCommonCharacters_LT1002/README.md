@@ -3,7 +3,7 @@
 **Data Structure:** Array  
 **Pattern:** Traversal  
 **LeetCode:** #1002  
-**Status:** Not Started
+**Status:** Solved
 
 ## Problem
 

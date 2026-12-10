@@ -7,9 +7,9 @@ Array problems grouped under **Fundamentals**.
 <!-- PROBLEM_TRACKER:START -->
 ## Progress Overview — A_Fundamentals
 
-**14 / 16 problem placements solved (87.5%)**
+**16 / 16 problem placements solved (100.0%)**
 
-🟩 Solved: 14 · 🟨 In Progress: 0 · ⬜ Not Started: 2
+🟩 Solved: 16 · 🟨 In Progress: 0 · ⬜ Not Started: 0
 
 This tracker is generated recursively. Update the **Status** field in an individual problem README.
 
@@ -25,8 +25,8 @@ This tracker is generated recursively. Update the **Status** field in an individ
 | [Merge Sorted Array — 88](AF_MergeSortedArray_LT88/README.md) | #88 | 🟩 Solved |
 | [Majority Element — 169](AG_MajorityElement_LT169/README.md) | #169 | 🟩 Solved |
 | [Missing Number — 268](AH_MissingNumber_LT268/README.md) | #268 | 🟩 Solved |
-| [Single Number — 136](AI_SingleNumber_LT136/README.md) | #136 | ⬜ Not Started |
-| [Third Maximum Number — 414](AJ_ThirdMaximumNumber_LT414/README.md) | #414 | ⬜ Not Started |
+| [Single Number — 136](AI_SingleNumber_LT136/README.md) | #136 | 🟩 Solved |
+| [Third Maximum Number — 414](AJ_ThirdMaximumNumber_LT414/README.md) | #414 | 🟩 Solved |
 | [Find Pivot Index — 724](AK_FindPivotIndex_LT724/README.md) | #724 | 🟩 Solved |
 | [Richest Customer Wealth — 1672](AL_RichestCustomerWealth_LT1672/README.md) | #1672 | 🟩 Solved |
 | [Find Numbers With Even Number Of Digits — 1295](AM_FindNumbersWithEvenNumberOfDigits_LT1295/README.md) | #1295 | 🟩 Solved |

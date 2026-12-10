@@ -3,7 +3,7 @@
 **Data Structure:** Array  
 **Pattern:** Fundamentals  
 **LeetCode:** #136  
-**Status:** Not Started
+**Status:** Solved
 
 ## Problem
 

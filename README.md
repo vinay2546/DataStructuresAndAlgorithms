@@ -19,13 +19,13 @@ Build the project with Maven. The hierarchical progress tracker is generated aut
 <!-- PROBLEM_TRACKER:START -->
 ## DSA Progress Overview
 
-**62 / 2314 problem placements solved (2.7%)**
+**69 / 2314 problem placements solved (3.0%)**
 
-🟩 Solved: 62 · 🟨 In Progress: 0 · ⬜ Not Started: 2252
+🟩 Solved: 69 · 🟨 In Progress: 0 · ⬜ Not Started: 2245
 
 | Top-level Directory | Total | Solved | In Progress | Not Started | Completion |
 |---|---:|---:|---:|---:|---:|
-| [Array](src/main/java/Array/README.md) | 351 | 18 | 0 | 333 | 5.1% |
+| [Array](src/main/java/Array/README.md) | 351 | 25 | 0 | 326 | 7.1% |
 | [Graph](src/main/java/Graph/README.md) | 233 | 0 | 0 | 233 | 0.0% |
 | [HashMap](src/main/java/HashMap/README.md) | 25 | 0 | 0 | 25 | 0.0% |
 | [HashSet](src/main/java/HashSet/README.md) | 17 | 0 | 0 | 17 | 0.0% |
