@@ -1,59 +1,46 @@
 # Tree
 
-Tree problems and algorithms organized by traversal and problem-solving pattern.
+## Overview
 
-## Progress Tracker
+Add a concise overview of this section.
 
-| Category | Total | Solved | Progress |
-|---|---:|---:|---:|
-| BFS | 39 | 18 | 46% |
-| DFS | 70 | 0 | 0% |
-| **Total** | **109** | **18** | **17%** |
+## Contents
 
-## BFS
+Add links to the important topics, subdirectories, or implementations.
 
-**18 / 39 solved**
+## Notes
 
-| Order | Problem | Status |
-|---:|---|:---:|
-| AA | Binary Tree Level Order Traversal — 102 | ✅ |
-| AB | Binary Tree Level Order Traversal II — 107 | ✅ |
-| AC | N-ary Tree Level Order Traversal — 429 | ✅ |
-| AD | Binary Tree Zigzag Level Order Traversal — 103 | ✅ |
-| AE | Average of Levels in Binary Tree — 637 | ✅ |
-| AF | Maximum Level Sum of a Binary Tree — 1161 | ✅ |
-| AG | Find Largest Value in Each Tree Row — 515 | ✅ |
-| AH | Deepest Leaves Sum — 1302 | ✅ |
-| AI | Kth Largest Sum in a Binary Tree — 2583 | ✅ |
-| AJ | Binary Tree Right Side View — 199 | ✅ |
-| AK | Find Bottom Left Tree Value — 513 | ✅ |
-| AL | Cousins in Binary Tree — 993 | ✅ |
-| AM | Populating Next Right Pointers in Each Node — 116 | ✅ |
-| AN | Populating Next Right Pointers in Each Node II — 117 | ✅ |
-| AO | Even Odd Tree — 1609 | ✅ |
-| AP | Cousins in Binary Tree II — 2641 | ⬜ |
-| AQ | Maximum Depth of Binary Tree — 104 | ✅ |
-| AR | Minimum Depth of Binary Tree — 111 | ✅ |
-| AS | Maximum Depth of N-ary Tree — 559 | ✅ |
-| AT | Add One Row to Tree — 623 | ✅ |
-| AU–BM | Remaining 19 BFS problems | ⬜ |
+Add learning notes or references relevant to this section.
 
-## DFS
+<!-- PROBLEM_TRACKER:START -->
+## Progress Overview — Tree
 
-**0 / 70 solved**
+**44 / 275 problem placements solved (16.0%)**
 
-All 70 DFS problem folders currently contain their README and Solution.java placeholder. Implementations will be added as problems are solved.
+🟩 Solved: 44 · 🟨 In Progress: 0 · ⬜ Not Started: 231
 
-## Structure
+This tracker is generated recursively. Update the **Status** field in an individual problem README.
 
-Tree/
-- BFS/
-  - <Problem>_<Id>/
-    - README.md
-    - Solution.java
-- DFS/
-  - <Problem>_<Id>/
-    - README.md
-    - Solution.java
-- Node.java
-- TreeNode.java
+### Subdirectories
+
+| Directory | Total | Solved | In Progress | Not Started | Completion |
+|---|---:|---:|---:|---:|---:|
+| [A_Fundamentals](A_Fundamentals/README.md) | 2 | 0 | 0 | 2 | 0.0% |
+| [B_Traversal](B_Traversal/README.md) | 110 | 44 | 0 | 66 | 40.0% |
+| [C_BinarySearchTrees](C_BinarySearchTrees/README.md) | 24 | 0 | 0 | 24 | 0.0% |
+| [D_PathProblems](D_PathProblems/README.md) | 13 | 0 | 0 | 13 | 0.0% |
+| [E_AncestorsAndDistance](E_AncestorsAndDistance/README.md) | 13 | 0 | 0 | 13 | 0.0% |
+| [F_ConstructionAndSerialization](F_ConstructionAndSerialization/README.md) | 13 | 0 | 0 | 13 | 0.0% |
+| [G_TransformationAndModification](G_TransformationAndModification/README.md) | 8 | 0 | 0 | 8 | 0.0% |
+| [H_SubtreeAndAggregation](H_SubtreeAndAggregation/README.md) | 16 | 0 | 0 | 16 | 0.0% |
+| [I_TreeProperties](I_TreeProperties/README.md) | 6 | 0 | 0 | 6 | 0.0% |
+| [J_SpecialTreesAndHierarchies](J_SpecialTreesAndHierarchies/README.md) | 10 | 0 | 0 | 10 | 0.0% |
+| [K_TreeQueries](K_TreeQueries/README.md) | 13 | 0 | 0 | 13 | 0.0% |
+| [L_TreeDynamicProgramming](L_TreeDynamicProgramming/README.md) | 9 | 0 | 0 | 9 | 0.0% |
+| [M_GreedyAndOptimization](M_GreedyAndOptimization/README.md) | 18 | 0 | 0 | 18 | 0.0% |
+| [N_AdvancedTreeTechniques](N_AdvancedTreeTechniques/README.md) | 16 | 0 | 0 | 16 | 0.0% |
+| [O_TreeDesignAndImplementation](O_TreeDesignAndImplementation/README.md) | 4 | 0 | 0 | 4 | 0.0% |
+
+
+<sub>Counts are problem-folder placements, not unique LeetCode IDs. Intentional duplicates are counted wherever they appear.</sub>
+<!-- PROBLEM_TRACKER:END -->
