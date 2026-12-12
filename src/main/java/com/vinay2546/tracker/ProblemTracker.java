@@ -200,7 +200,7 @@ public final class ProblemTracker {
                 // This is our own generated container, not a new custom section.
                 // Earlier tracker versions nested one "### Additional Notes" per build.
                 String notes = content.replaceFirst(
-                        "(?i)\\A(?:### [ \\t]+Additional Notes[ \\t]*(?:\\R[ \\t]*)*)+", "").strip();
+                        "(?i)\\A(?:###[ \\t]+Additional Notes[ \\t]*(?:\\R[ \\t]*)*)+", "").strip();
                 if (!notes.isEmpty()) additionalNotes.add(notes);
             } else if (!content.isEmpty()) {
                 additionalNotes.add("### " + match.title() + "\n\n" + content);
