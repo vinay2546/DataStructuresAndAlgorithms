@@ -25,11 +25,11 @@ This tracker is generated recursively. Update the **Status** field in an individ
 
 | Directory | Total | Solved | In Progress | Not Started | Completion |
 |---|---:|---:|---:|---:|---:|
-| [Advanced](Advanced/README.md) | 3 | 0 | 0 | 3 | 0.0% |
-| [Greedy](Greedy/README.md) | 6 | 0 | 0 | 6 | 0.0% |
-| [MergeK](MergeK/README.md) | 3 | 0 | 0 | 3 | 0.0% |
-| [MinMaxHeap](MinMaxHeap/README.md) | 4 | 0 | 0 | 4 | 0.0% |
-| [TopK](TopK/README.md) | 5 | 0 | 0 | 5 | 0.0% |
+| [A_Advanced](A_Advanced/README.md) | 3 | 0 | 0 | 3 | 0.0% |
+| [B_Greedy](B_Greedy/README.md) | 6 | 0 | 0 | 6 | 0.0% |
+| [C_MergeK](C_MergeK/README.md) | 3 | 0 | 0 | 3 | 0.0% |
+| [D_MinMaxHeap](D_MinMaxHeap/README.md) | 4 | 0 | 0 | 4 | 0.0% |
+| [E_TopK](E_TopK/README.md) | 5 | 0 | 0 | 5 | 0.0% |
 
 
 <sub>Counts are problem-folder placements, not unique LeetCode IDs. Intentional duplicates are counted wherever they appear.</sub>
