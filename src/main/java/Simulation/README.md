@@ -1,5 +1,13 @@
 # Simulation
 
-Complete LeetCode catalog placeholders.
+LeetCode Simulation categorized learning roadmap.
 
-Problems added in this PR: 34
+**Total problems:** 34
+
+## Categories
+
+- [A_ArrayAndStringSimulation](A_ArrayAndStringSimulation/README.md) — 13 problems
+- [B_StateMachineSimulation](B_StateMachineSimulation/README.md) — 4 problems
+- [C_AdvancedSimulation](C_AdvancedSimulation/README.md) — 17 problems
+
+Every problem retains its README and solution placeholder.
