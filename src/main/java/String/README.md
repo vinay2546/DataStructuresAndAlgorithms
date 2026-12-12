@@ -25,13 +25,13 @@ This tracker is generated recursively. Update the **Status** field in an individ
 
 | Directory | Total | Solved | In Progress | Not Started | Completion |
 |---|---:|---:|---:|---:|---:|
-| [Advanced](Advanced/README.md) | 5 | 0 | 0 | 5 | 0.0% |
-| [DP](DP/README.md) | 4 | 0 | 0 | 4 | 0.0% |
-| [Fundamentals](Fundamentals/README.md) | 6 | 0 | 0 | 6 | 0.0% |
-| [Hashing](Hashing/README.md) | 4 | 0 | 0 | 4 | 0.0% |
-| [SlidingWindow](SlidingWindow/README.md) | 5 | 0 | 0 | 5 | 0.0% |
-| [StackParsing](StackParsing/README.md) | 4 | 0 | 0 | 4 | 0.0% |
-| [TwoPointers](TwoPointers/README.md) | 5 | 0 | 0 | 5 | 0.0% |
+| [A_Fundamentals](A_Fundamentals/README.md) | 6 | 0 | 0 | 6 | 0.0% |
+| [B_TwoPointers](B_TwoPointers/README.md) | 5 | 0 | 0 | 5 | 0.0% |
+| [C_SlidingWindow](C_SlidingWindow/README.md) | 5 | 0 | 0 | 5 | 0.0% |
+| [D_Hashing](D_Hashing/README.md) | 4 | 0 | 0 | 4 | 0.0% |
+| [E_StackParsing](E_StackParsing/README.md) | 4 | 0 | 0 | 4 | 0.0% |
+| [F_DynamicProgramming](F_DynamicProgramming/README.md) | 4 | 0 | 0 | 4 | 0.0% |
+| [G_Advanced](G_Advanced/README.md) | 5 | 0 | 0 | 5 | 0.0% |
 
 
 <sub>Counts are problem-folder placements, not unique LeetCode IDs. Intentional duplicates are counted wherever they appear.</sub>
