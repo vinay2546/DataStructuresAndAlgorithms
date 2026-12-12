@@ -1,8 +1,35 @@
 # 866. Prime Palindrome
 
+**Data Structure:** Math  
+**Pattern:** NumberTheory  
+**LeetCode:** #866  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/prime-palindrome/
 - Difficulty: Medium
 - Topics: Math, Number Theory, Primality Test
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

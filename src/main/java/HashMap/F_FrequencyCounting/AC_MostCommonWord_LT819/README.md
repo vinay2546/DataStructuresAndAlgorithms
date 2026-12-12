@@ -1,8 +1,35 @@
 # 819. Most Common Word
 
+**Data Structure:** HashMap  
+**Pattern:** FrequencyCounting  
+**LeetCode:** #819  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/most-common-word/
 - Difficulty: Easy
 - Topics: Array, Hash Table, String, Counting
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

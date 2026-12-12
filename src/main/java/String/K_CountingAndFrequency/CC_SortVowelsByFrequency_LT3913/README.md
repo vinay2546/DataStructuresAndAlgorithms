@@ -1,8 +1,35 @@
 # 3913. Sort Vowels by Frequency
 
+**Data Structure:** String  
+**Pattern:** CountingAndFrequency  
+**LeetCode:** #3913  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/sort-vowels-by-frequency/
 - Difficulty: Medium
 - Topics: String, Sorting, Counting
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

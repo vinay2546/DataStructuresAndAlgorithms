@@ -1,8 +1,35 @@
 # 3262. Find Overlapping Shifts
 
+**Data Structure:** Database  
+**Pattern:** FilteringAndSorting  
+**LeetCode:** #3262  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/find-overlapping-shifts/
 - Difficulty: Medium
 - Topics: Database
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

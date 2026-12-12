@@ -13,7 +13,7 @@ Add links to the important topics, subdirectories, or implementations.
 Add learning notes or references relevant to this section.
 
 <!-- PROBLEM_TRACKER:START -->
-## Progress Overview — GridBFSDFS
+## Progress Overview — E_GridBFSDFS
 
 **0 / 6 problem placements solved (0.0%)**
 

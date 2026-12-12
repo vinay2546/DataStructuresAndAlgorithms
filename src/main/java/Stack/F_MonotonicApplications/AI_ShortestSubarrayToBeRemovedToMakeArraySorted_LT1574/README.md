@@ -1,8 +1,35 @@
 # 1574. Shortest Subarray to be Removed to Make Array Sorted
 
+**Data Structure:** Stack  
+**Pattern:** MonotonicApplications  
+**LeetCode:** #1574  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/shortest-subarray-to-be-removed-to-make-array-sorted/
 - Difficulty: Medium
 - Topics: Array, Two Pointers, Binary Search, Stack, Monotonic Stack
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

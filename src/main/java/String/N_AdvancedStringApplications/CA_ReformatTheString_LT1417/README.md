@@ -1,8 +1,35 @@
 # 1417. Reformat The String
 
+**Data Structure:** String  
+**Pattern:** AdvancedStringApplications  
+**LeetCode:** #1417  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/reformat-the-string/
 - Difficulty: Easy
 - Topics: String
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

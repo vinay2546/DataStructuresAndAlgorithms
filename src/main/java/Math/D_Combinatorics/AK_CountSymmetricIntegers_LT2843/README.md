@@ -1,8 +1,35 @@
 # 2843.   Count Symmetric Integers
 
+**Data Structure:** Math  
+**Pattern:** Combinatorics  
+**LeetCode:** #2843  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/count-symmetric-integers/
 - Difficulty: Easy
 - Topics: Math, Enumeration
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

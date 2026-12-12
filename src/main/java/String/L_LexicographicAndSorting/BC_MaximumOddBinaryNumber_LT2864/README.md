@@ -1,8 +1,35 @@
 # 2864. Maximum Odd Binary Number
 
+**Data Structure:** String  
+**Pattern:** LexicographicAndSorting  
+**LeetCode:** #2864  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/maximum-odd-binary-number/
 - Difficulty: Easy
 - Topics: Math, String, Greedy
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

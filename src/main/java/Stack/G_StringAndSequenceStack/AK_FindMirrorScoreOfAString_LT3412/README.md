@@ -1,8 +1,35 @@
 # 3412. Find Mirror Score of a String
 
+**Data Structure:** Stack  
+**Pattern:** StringAndSequenceStack  
+**LeetCode:** #3412  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/find-mirror-score-of-a-string/
 - Difficulty: Medium
 - Topics: Hash Table, String, Stack, Simulation
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

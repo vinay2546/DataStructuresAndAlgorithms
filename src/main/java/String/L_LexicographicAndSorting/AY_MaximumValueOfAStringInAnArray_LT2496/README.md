@@ -1,8 +1,35 @@
 # 2496. Maximum Value of a String in an Array
 
+**Data Structure:** String  
+**Pattern:** LexicographicAndSorting  
+**LeetCode:** #2496  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/maximum-value-of-a-string-in-an-array/
 - Difficulty: Easy
 - Topics: Array, String
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

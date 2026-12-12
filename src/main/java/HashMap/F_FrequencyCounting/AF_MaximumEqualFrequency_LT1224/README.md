@@ -1,8 +1,35 @@
 # 1224. Maximum Equal Frequency
 
+**Data Structure:** HashMap  
+**Pattern:** FrequencyCounting  
+**LeetCode:** #1224  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/maximum-equal-frequency/
 - Difficulty: Hard
 - Topics: Array, Hash Table
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

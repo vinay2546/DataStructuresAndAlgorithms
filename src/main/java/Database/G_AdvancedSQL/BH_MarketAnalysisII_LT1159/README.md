@@ -1,8 +1,35 @@
 # 1159. Market Analysis II
 
+**Data Structure:** Database  
+**Pattern:** AdvancedSQL  
+**LeetCode:** #1159  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/market-analysis-ii/
 - Difficulty: Hard
 - Topics: Database
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

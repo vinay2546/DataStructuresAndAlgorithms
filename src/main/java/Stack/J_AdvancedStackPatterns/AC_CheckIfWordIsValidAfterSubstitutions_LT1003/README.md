@@ -1,8 +1,35 @@
 # 1003. Check If Word Is Valid After Substitutions
 
+**Data Structure:** Stack  
+**Pattern:** AdvancedStackPatterns  
+**LeetCode:** #1003  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/check-if-word-is-valid-after-substitutions/
 - Difficulty: Medium
 - Topics: String, Stack
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

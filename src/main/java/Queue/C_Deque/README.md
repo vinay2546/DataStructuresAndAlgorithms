@@ -13,7 +13,7 @@ Add links to the important topics, subdirectories, or implementations.
 Add learning notes or references relevant to this section.
 
 <!-- PROBLEM_TRACKER:START -->
-## Progress Overview — Deque
+## Progress Overview — C_Deque
 
 **0 / 4 problem placements solved (0.0%)**
 

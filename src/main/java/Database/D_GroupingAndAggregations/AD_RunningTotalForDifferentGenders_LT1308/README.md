@@ -1,8 +1,35 @@
 # 1308. Running Total for Different Genders
 
+**Data Structure:** Database  
+**Pattern:** GroupingAndAggregations  
+**LeetCode:** #1308  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/running-total-for-different-genders/
 - Difficulty: Medium
 - Topics: Database
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

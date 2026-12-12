@@ -1,8 +1,35 @@
 # 4060. Count Evenly Good Integers
 
+**Data Structure:** Algorithms  
+**Pattern:** Fundamentals  
+**LeetCode:** #4060  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/count-evenly-good-integers/
 - Difficulty: Hard
 - Topics: Uncategorized
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

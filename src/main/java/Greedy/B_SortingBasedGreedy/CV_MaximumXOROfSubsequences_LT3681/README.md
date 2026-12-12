@@ -1,8 +1,35 @@
 # 3681. Maximum XOR of Subsequences
 
+**Data Structure:** Greedy  
+**Pattern:** SortingBasedGreedy  
+**LeetCode:** #3681  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/maximum-xor-of-subsequences/
 - Difficulty: Hard
 - Topics: Array, Math, Greedy, Bit Manipulation
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

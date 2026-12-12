@@ -1,8 +1,35 @@
 # 3929. Minimum Partition Score II
 
+**Data Structure:** Queue  
+**Pattern:** MonotonicDequeApplications  
+**LeetCode:** #3929  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/minimum-partition-score-ii/
 - Difficulty: Hard
 - Topics: Array, Binary Search, Dynamic Programming, Queue, Prefix Sum, Monotonic Queue
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

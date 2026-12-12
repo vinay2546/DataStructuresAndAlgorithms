@@ -1,8 +1,35 @@
 # 2837. Total Traveled Distance
 
+**Data Structure:** Database  
+**Pattern:** GroupingAndAggregations  
+**LeetCode:** #2837  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/total-traveled-distance/
 - Difficulty: Easy
 - Topics: Database
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

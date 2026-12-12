@@ -1,8 +1,35 @@
 # 3922. Minimum Flips to Make Binary String Coherent
 
+**Data Structure:** String  
+**Pattern:** LexicographicAndSorting  
+**LeetCode:** #3922  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/minimum-flips-to-make-binary-string-coherent/
 - Difficulty: Medium
 - Topics: String
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

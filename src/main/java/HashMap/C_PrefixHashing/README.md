@@ -13,7 +13,7 @@ Add links to the important topics, subdirectories, or implementations.
 Add learning notes or references relevant to this section.
 
 <!-- PROBLEM_TRACKER:START -->
-## Progress Overview — PrefixHashing
+## Progress Overview — C_PrefixHashing
 
 **0 / 5 problem placements solved (0.0%)**
 

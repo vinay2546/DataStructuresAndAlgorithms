@@ -1,8 +1,35 @@
 # 2446. Determine if Two Events Have Conflict
 
+**Data Structure:** String  
+**Pattern:** AdvancedStringApplications  
+**LeetCode:** #2446  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/determine-if-two-events-have-conflict/
 - Difficulty: Easy
 - Topics: Array, String
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

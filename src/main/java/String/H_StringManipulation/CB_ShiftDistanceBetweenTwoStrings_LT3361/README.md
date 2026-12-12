@@ -1,8 +1,35 @@
 # 3361. Shift Distance Between Two Strings
 
+**Data Structure:** String  
+**Pattern:** StringManipulation  
+**LeetCode:** #3361  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/shift-distance-between-two-strings/
 - Difficulty: Medium
 - Topics: Array, String, Prefix Sum
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

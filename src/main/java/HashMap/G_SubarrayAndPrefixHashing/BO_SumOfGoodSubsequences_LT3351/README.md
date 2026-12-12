@@ -1,8 +1,35 @@
 # 3351. Sum of Good Subsequences
 
+**Data Structure:** HashMap  
+**Pattern:** SubarrayAndPrefixHashing  
+**LeetCode:** #3351  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/sum-of-good-subsequences/
 - Difficulty: Hard
 - Topics: Array, Hash Table, Dynamic Programming
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

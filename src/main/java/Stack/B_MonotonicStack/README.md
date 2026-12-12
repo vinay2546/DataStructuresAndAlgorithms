@@ -13,7 +13,7 @@ Add links to the important topics, subdirectories, or implementations.
 Add learning notes or references relevant to this section.
 
 <!-- PROBLEM_TRACKER:START -->
-## Progress Overview — MonotonicStack
+## Progress Overview — B_MonotonicStack
 
 **0 / 8 problem placements solved (0.0%)**
 

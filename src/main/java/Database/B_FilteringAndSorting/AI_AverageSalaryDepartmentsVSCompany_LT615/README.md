@@ -1,8 +1,35 @@
 # 615. Average Salary: Departments VS Company
 
+**Data Structure:** Database  
+**Pattern:** FilteringAndSorting  
+**LeetCode:** #615  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/average-salary-departments-vs-company/
 - Difficulty: Hard
 - Topics: Database
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

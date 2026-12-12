@@ -5,9 +5,9 @@ Array problems organized by the learning roadmap below. Problems may appear in m
 <!-- PROBLEM_TRACKER:START -->
 ## Progress Overview — Array
 
-**25 / 351 problem placements solved (7.1%)**
+**31 / 351 problem placements solved (8.8%)**
 
-🟩 Solved: 25 · 🟨 In Progress: 0 · ⬜ Not Started: 326
+🟩 Solved: 31 · 🟨 In Progress: 0 · ⬜ Not Started: 320
 
 This tracker is generated recursively. Update the **Status** field in an individual problem README.
 
@@ -17,7 +17,7 @@ This tracker is generated recursively. Update the **Status** field in an individ
 |---|---:|---:|---:|---:|---:|
 | [A_Fundamentals](A_Fundamentals/README.md) | 16 | 16 | 0 | 0 | 100.0% |
 | [B_Traversal](B_Traversal/README.md) | 10 | 9 | 0 | 1 | 90.0% |
-| [C_BasicSearching](C_BasicSearching/README.md) | 9 | 0 | 0 | 9 | 0.0% |
+| [C_BasicSearching](C_BasicSearching/README.md) | 9 | 6 | 0 | 3 | 66.7% |
 | [D_InPlaceManipulation](D_InPlaceManipulation/README.md) | 15 | 0 | 0 | 15 | 0.0% |
 | [E_TwoPointers](E_TwoPointers/README.md) | 17 | 0 | 0 | 17 | 0.0% |
 | [F_Hashing](F_Hashing/README.md) | 17 | 0 | 0 | 17 | 0.0% |

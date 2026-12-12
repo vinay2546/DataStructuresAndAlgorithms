@@ -1,8 +1,35 @@
 # 3298. Count Substrings That Can Be Rearranged to Contain a String II
 
+**Data Structure:** HashMap  
+**Pattern:** FrequencyCounting  
+**LeetCode:** #3298  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/count-substrings-that-can-be-rearranged-to-contain-a-string-ii/
 - Difficulty: Hard
 - Topics: Hash Table, String, Sliding Window
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

@@ -1,8 +1,35 @@
 # 2939. Maximum Xor Product
 
+**Data Structure:** Greedy  
+**Pattern:** SortingBasedGreedy  
+**LeetCode:** #2939  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/maximum-xor-product/
 - Difficulty: Medium
 - Topics: Math, Greedy, Bit Manipulation
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

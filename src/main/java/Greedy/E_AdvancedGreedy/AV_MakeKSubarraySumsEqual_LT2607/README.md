@@ -1,8 +1,35 @@
 # 2607. Make K-Subarray Sums Equal
 
+**Data Structure:** Greedy  
+**Pattern:** AdvancedGreedy  
+**LeetCode:** #2607  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/make-k-subarray-sums-equal/
 - Difficulty: Medium
 - Topics: Array, Math, Greedy, Sorting, Number Theory
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

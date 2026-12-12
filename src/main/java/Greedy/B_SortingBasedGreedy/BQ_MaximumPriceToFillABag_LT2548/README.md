@@ -1,8 +1,35 @@
 # 2548. Maximum Price to Fill a Bag
 
+**Data Structure:** Greedy  
+**Pattern:** SortingBasedGreedy  
+**LeetCode:** #2548  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/maximum-price-to-fill-a-bag/
 - Difficulty: Medium
 - Topics: Array, Greedy, Sorting
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

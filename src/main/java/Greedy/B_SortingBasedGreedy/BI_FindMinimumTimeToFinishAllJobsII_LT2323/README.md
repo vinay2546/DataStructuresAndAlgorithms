@@ -1,8 +1,35 @@
 # 2323. Find Minimum Time to Finish All Jobs II
 
+**Data Structure:** Greedy  
+**Pattern:** SortingBasedGreedy  
+**LeetCode:** #2323  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/find-minimum-time-to-finish-all-jobs-ii/
 - Difficulty: Medium
 - Topics: Array, Greedy, Sorting
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

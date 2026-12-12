@@ -1,8 +1,35 @@
 # 2964. Number of Divisible Triplet Sums
 
+**Data Structure:** HashMap  
+**Pattern:** SubarrayAndPrefixHashing  
+**LeetCode:** #2964  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/number-of-divisible-triplet-sums/
 - Difficulty: Medium
 - Topics: Array, Hash Table
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

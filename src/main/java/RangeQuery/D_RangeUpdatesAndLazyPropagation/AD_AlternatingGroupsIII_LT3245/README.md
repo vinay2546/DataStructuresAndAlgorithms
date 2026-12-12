@@ -1,8 +1,35 @@
 # 3245. Alternating Groups III
 
+**Data Structure:** RangeQuery  
+**Pattern:** RangeUpdatesAndLazyPropagation  
+**LeetCode:** #3245  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/alternating-groups-iii/
 - Difficulty: Hard
 - Topics: Array, Binary Indexed Tree, Ordered Set
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

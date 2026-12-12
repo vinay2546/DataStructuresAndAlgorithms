@@ -1,8 +1,35 @@
 # 3125. Maximum Number That Makes Result of Bitwise AND Zero
 
+**Data Structure:** String  
+**Pattern:** LexicographicAndSorting  
+**LeetCode:** #3125  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/maximum-number-that-makes-result-of-bitwise-and-zero/
 - Difficulty: Medium
 - Topics: String, Greedy, Sorting
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

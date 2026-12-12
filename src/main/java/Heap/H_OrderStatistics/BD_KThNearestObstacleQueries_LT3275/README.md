@@ -1,8 +1,35 @@
 # 3275. K-th Nearest Obstacle Queries
 
+**Data Structure:** Heap  
+**Pattern:** OrderStatistics  
+**LeetCode:** #3275  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/k-th-nearest-obstacle-queries/
 - Difficulty: Medium
 - Topics: Array, Heap (Priority Queue)
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

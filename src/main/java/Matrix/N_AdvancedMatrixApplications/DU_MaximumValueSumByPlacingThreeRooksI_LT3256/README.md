@@ -1,8 +1,35 @@
 # 3256. Maximum Value Sum by Placing Three Rooks I
 
+**Data Structure:** Matrix  
+**Pattern:** AdvancedMatrixApplications  
+**LeetCode:** #3256  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/maximum-value-sum-by-placing-three-rooks-i/
 - Difficulty: Hard
 - Topics: Array, Dynamic Programming, Matrix, Enumeration
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

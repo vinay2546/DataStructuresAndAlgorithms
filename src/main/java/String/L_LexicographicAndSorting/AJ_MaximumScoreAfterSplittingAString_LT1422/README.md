@@ -1,8 +1,35 @@
 # 1422. Maximum Score After Splitting a String
 
+**Data Structure:** String  
+**Pattern:** LexicographicAndSorting  
+**LeetCode:** #1422  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/maximum-score-after-splitting-a-string/
 - Difficulty: Easy
 - Topics: String, Prefix Sum
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

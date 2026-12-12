@@ -1,8 +1,35 @@
 # 1033. Moving Stones Until Consecutive
 
+**Data Structure:** Math  
+**Pattern:** AdvancedMath  
+**LeetCode:** #1033  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/moving-stones-until-consecutive/
 - Difficulty: Medium
 - Topics: Math, Brainteaser
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

@@ -1,8 +1,35 @@
 # 2091. Removing Minimum and Maximum From Array
 
+**Data Structure:** Greedy  
+**Pattern:** SortingBasedGreedy  
+**LeetCode:** #2091  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/removing-minimum-and-maximum-from-array/
 - Difficulty: Medium
 - Topics: Array, Greedy
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

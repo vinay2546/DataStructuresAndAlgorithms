@@ -1,8 +1,35 @@
 # 3603. Minimum Cost Path with Alternating Directions II
 
+**Data Structure:** Matrix  
+**Pattern:** GridTraversalAndPaths  
+**LeetCode:** #3603  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/minimum-cost-path-with-alternating-directions-ii/
 - Difficulty: Medium
 - Topics: Array, Dynamic Programming, Matrix
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution

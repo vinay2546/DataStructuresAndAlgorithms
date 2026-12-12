@@ -1,8 +1,35 @@
 # 282. Expression Add Operators
 
+**Data Structure:** String  
+**Pattern:** EncodingAndParsing  
+**LeetCode:** #282  
+**Status:** Not Started
+
+## Problem
+
 - LeetCode: https://leetcode.com/problems/expression-add-operators/
 - Difficulty: Hard
 - Topics: Math, String, Backtracking
 
-## Status
+## Approach
+
+Add a brief explanation of the chosen approach.
+
+## Algorithm
+
+1. Add the solution steps.
+
+## Complexity
+
+- **Time:** Add time complexity.
+- **Space:** Add space complexity.
+
+## Solution
+
+See [Solution.java](./Solution.java).
+
+## Additional Notes
+
+### Status
+
 - [ ] Solution
