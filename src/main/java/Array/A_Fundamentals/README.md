@@ -1,0 +1,38 @@
+# Fundamentals
+
+Array problems grouped under **Fundamentals**.
+
+
+
+<!-- PROBLEM_TRACKER:START -->
+## Progress Overview — A_Fundamentals
+
+**16 / 16 problem placements solved (100.0%)**
+
+🟩 Solved: 16 · 🟨 In Progress: 0 · ⬜ Not Started: 0
+
+This tracker is generated recursively. Update the **Status** field in an individual problem README.
+
+### Problems in this directory
+
+| Problem | LeetCode # | Status |
+|---|---:|---|
+| [Two Sum — 1](AA_TwoSum_LT1/README.md) | #1 | 🟩 Solved |
+| [Best Time To Buy And Sell Stock — 121](AB_BestTimeToBuyAndSellStock_LT121/README.md) | #121 | 🟩 Solved |
+| [Contains Duplicate — 217](AC_ContainsDuplicate_LT217/README.md) | #217 | 🟩 Solved |
+| [Plus One — 66](AD_PlusOne_LT66/README.md) | #66 | 🟩 Solved |
+| [Remove Element — 27](AE_RemoveElement_LT27/README.md) | #27 | 🟩 Solved |
+| [Merge Sorted Array — 88](AF_MergeSortedArray_LT88/README.md) | #88 | 🟩 Solved |
+| [Majority Element — 169](AG_MajorityElement_LT169/README.md) | #169 | 🟩 Solved |
+| [Missing Number — 268](AH_MissingNumber_LT268/README.md) | #268 | 🟩 Solved |
+| [Single Number — 136](AI_SingleNumber_LT136/README.md) | #136 | 🟩 Solved |
+| [Third Maximum Number — 414](AJ_ThirdMaximumNumber_LT414/README.md) | #414 | 🟩 Solved |
+| [Find Pivot Index — 724](AK_FindPivotIndex_LT724/README.md) | #724 | 🟩 Solved |
+| [Richest Customer Wealth — 1672](AL_RichestCustomerWealth_LT1672/README.md) | #1672 | 🟩 Solved |
+| [Find Numbers With Even Number Of Digits — 1295](AM_FindNumbersWithEvenNumberOfDigits_LT1295/README.md) | #1295 | 🟩 Solved |
+| [How Many Numbers Are Smaller Than The Current Number — 1365](AN_HowManyNumbersAreSmallerThanTheCurrentNumber_LT1365/README.md) | #1365 | 🟩 Solved |
+| [Shuffle The Array — 1470](AO_ShuffleTheArray_LT1470/README.md) | #1470 | 🟩 Solved |
+| [Median Of Two Sorter Array — 4](AP_MedianOfTwoSortedArray_LT4/README.md) | #4 | 🟩 Solved |
+
+<sub>Counts are problem-folder placements, not unique LeetCode IDs. Intentional duplicates are counted wherever they appear.</sub>
+<!-- PROBLEM_TRACKER:END -->
