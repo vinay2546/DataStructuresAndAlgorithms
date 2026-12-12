@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3027: Find the Number of Ways to Place People II
-// Sorting / General
+package Sorting.E_AdvancedSortingPatterns.AR_FindTheNumberOfWaysToPlacePeopleII_LT3027;
+
+// Placeholder — LeetCode 3027: Find The Number Of Ways To Place People II
 
 class Solution {
 }

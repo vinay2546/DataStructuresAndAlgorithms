@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1333: Filter Restaurants by Vegan-Friendly, Price and Distance
-// Sorting / General
+package Sorting.E_AdvancedSortingPatterns.AD_FilterRestaurantsByVeganFriendlyPriceAndDistance_LT1333;
+
+// Placeholder — LeetCode 1333: Filter Restaurants By Vegan Friendly Price And Distance
 
 class Solution {
 }

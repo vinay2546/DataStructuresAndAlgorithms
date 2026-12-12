@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2943: Maximize Area of Square Hole in Grid
-// Sorting / General
+package Sorting.E_AdvancedSortingPatterns.AO_MaximizeAreaOfSquareHoleInGrid_LT2943;
+
+// Placeholder — LeetCode 2943: Maximize Area Of Square Hole In Grid
 
 class Solution {
 }
