@@ -1,4 +1,4 @@
-package HashMap.Fundamentals.AA_TwoSum_LT1;
+package HashMap.A_Fundamentals.AA_TwoSum_LT1;
 
 // Placeholder — LeetCode 1: TwoSum
 // HashMap / Fundamentals
