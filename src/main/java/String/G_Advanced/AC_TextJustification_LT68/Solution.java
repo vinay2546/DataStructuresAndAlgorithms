@@ -1,4 +1,4 @@
-package String.Advanced.AC_TextJustification_LT68;
+package String.G_Advanced.AC_TextJustification_LT68;
 
 // Placeholder — LeetCode 68: TextJustification
 
