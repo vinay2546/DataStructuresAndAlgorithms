@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2553: Separate the Digits in an Array
-// Simulation / General
+package Simulation.A_ArrayAndStringSimulation.AG_SeparateTheDigitsInAnArray_LT2553;
+
+// Placeholder — LeetCode 2553: Separate The Digits In An Array
 
 class Solution {
 }

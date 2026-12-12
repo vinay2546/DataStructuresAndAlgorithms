@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 157: Read N Characters Given Read4
-// Simulation / General
+package Simulation.C_AdvancedSimulation.AA_ReadNCharactersGivenRead4_LT157;
+
+// Placeholder — LeetCode 157: Read NCharacters Given Read4
 
 class Solution {
 }

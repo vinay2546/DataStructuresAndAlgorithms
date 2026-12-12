@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1560: Most Visited Sector in  a Circular Track
-// Simulation / General
+package Simulation.C_AdvancedSimulation.AG_MostVisitedSectorInACircularTrack_LT1560;
+
+// Placeholder — LeetCode 1560: Most Visited Sector In ACircular Track
 
 class Solution {
 }
