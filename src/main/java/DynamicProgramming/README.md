@@ -1,10 +1,10 @@
-# DynamicProgramming
+# Dynamic Programming
 
-LeetCode DynamicProgramming problems organized in a progressive learning roadmap.
+Learning roadmap from DP fundamentals to advanced state transitions.
 
-**Problem placements:** 244
+**Problems:** 244
 
-## Learning categories
+## Categories
 
 - [A_Fundamentals](A_Fundamentals/README.md) — 7 problems
 - [B_OneDimensionalDP](B_OneDimensionalDP/README.md) — 5 problems
@@ -15,6 +15,9 @@ LeetCode DynamicProgramming problems organized in a progressive learning roadmap
 - [G_IntervalDP](G_IntervalDP/README.md) — 1 problems
 - [H_TreeAndGraphDP](H_TreeAndGraphDP/README.md) — 2 problems
 - [I_BitmaskAndStateDP](I_BitmaskAndStateDP/README.md) — 1 problems
-- [J_AdvancedOptimization](J_AdvancedOptimization/README.md) — 187 problems
+- [J_GamesAndDecisionDP](J_GamesAndDecisionDP/README.md) — 39 problems
+- [K_CountingAndCombinatorialDP](K_CountingAndCombinatorialDP/README.md) — 43 problems
+- [L_TradingAndProfitDP](L_TradingAndProfitDP/README.md) — 14 problems
+- [M_SchedulingAndPathOptimization](M_SchedulingAndPathOptimization/README.md) — 36 problems
+- [N_AdvancedStateTransitions](N_AdvancedStateTransitions/README.md) — 55 problems
 
-Each problem retains its README and Java solution placeholder. Prefixes restart at `AA_` within each category.
