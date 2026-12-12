@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3132: Find the Integer Added to Array II
-// TwoPointers / General
+package TwoPointers.D_AdvancedPatterns.AX_FindTheIntegerAddedToArrayII_LT3132;
+
+// Placeholder — LeetCode 3132: Find The Integer Added To Array II
 
 class Solution {
 }

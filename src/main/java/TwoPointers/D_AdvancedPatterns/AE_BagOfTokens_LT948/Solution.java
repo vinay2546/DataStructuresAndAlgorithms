@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 948: Bag of Tokens
-// TwoPointers / General
+package TwoPointers.D_AdvancedPatterns.AE_BagOfTokens_LT948;
+
+// Placeholder — LeetCode 948: Bag Of Tokens
 
 class Solution {
 }
