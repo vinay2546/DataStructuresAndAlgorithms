@@ -25,13 +25,13 @@ This tracker is generated recursively. Update the **Status** field in an individ
 
 | Directory | Total | Solved | In Progress | Not Started | Completion |
 |---|---:|---:|---:|---:|---:|
-| [Advanced](Advanced/README.md) | 5 | 0 | 0 | 5 | 0.0% |
-| [Fundamentals](Fundamentals/README.md) | 5 | 0 | 0 | 5 | 0.0% |
-| [GridBFSDFS](GridBFSDFS/README.md) | 6 | 0 | 0 | 6 | 0.0% |
-| [InPlace](InPlace/README.md) | 4 | 0 | 0 | 4 | 0.0% |
-| [PrefixDP](PrefixDP/README.md) | 5 | 0 | 0 | 5 | 0.0% |
-| [Search](Search/README.md) | 4 | 0 | 0 | 4 | 0.0% |
-| [Traversal](Traversal/README.md) | 4 | 0 | 0 | 4 | 0.0% |
+| [A_Advanced](A_Advanced/README.md) | 5 | 0 | 0 | 5 | 0.0% |
+| [B_Fundamentals](B_Fundamentals/README.md) | 5 | 0 | 0 | 5 | 0.0% |
+| [C_GridBFSDFS](C_GridBFSDFS/README.md) | 6 | 0 | 0 | 6 | 0.0% |
+| [D_InPlace](D_InPlace/README.md) | 4 | 0 | 0 | 4 | 0.0% |
+| [E_PrefixDP](E_PrefixDP/README.md) | 5 | 0 | 0 | 5 | 0.0% |
+| [F_Search](F_Search/README.md) | 4 | 0 | 0 | 4 | 0.0% |
+| [G_Traversal](G_Traversal/README.md) | 4 | 0 | 0 | 4 | 0.0% |
 
 
 <sub>Counts are problem-folder placements, not unique LeetCode IDs. Intentional duplicates are counted wherever they appear.</sub>
