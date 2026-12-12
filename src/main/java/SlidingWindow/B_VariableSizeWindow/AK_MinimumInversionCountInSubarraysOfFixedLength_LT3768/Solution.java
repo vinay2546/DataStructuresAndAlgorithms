@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3768: Minimum Inversion Count in Subarrays of Fixed Length
-// SlidingWindow / General
+package SlidingWindow.B_VariableSizeWindow.AK_MinimumInversionCountInSubarraysOfFixedLength_LT3768;
+
+// Placeholder — LeetCode 3768: Minimum Inversion Count In Subarrays Of Fixed Length
 
 class Solution {
 }
