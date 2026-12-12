@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3915: Maximum Sum of Alternating Subsequence With Distance at Least K
-// RangeQuery / General
+package RangeQuery.E_SequenceAndSubsequenceQueries.AE_MaximumSumOfAlternatingSubsequenceWithDistanceAtLeastK_LT3915;
+
+// Placeholder — LeetCode 3915: Maximum Sum Of Alternating Subsequence With Distance At Least K
 
 class Solution {
 }
