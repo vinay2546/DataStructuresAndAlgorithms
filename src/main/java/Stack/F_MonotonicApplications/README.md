@@ -1,6 +1,6 @@
 # Monotonic Applications
 
-**Stack problems:** 39
+**Problems:** 39
 
 ## Problems
 
@@ -30,16 +30,16 @@
 - [MaximalRangeThatEachElementIsMaximumInIt — #2832](AX_MaximalRangeThatEachElementIsMaximumInIt_LT2832/README.md)
 - [MaximumLengthOfSemiDecreasingSubarrays — #2863](AY_MaximumLengthOfSemiDecreasingSubarrays_LT2863/README.md)
 - [BeautifulTowersI — #2865](AZ_BeautifulTowersI_LT2865/README.md)
-- [BeautifulTowersII — #2866](AA_BeautifulTowersII_LT2866/README.md)
-- [FindMaximumNonDecreasingArrayLength — #2945](AB_FindMaximumNonDecreasingArrayLength_LT2945/README.md)
-- [FindTheNumberOfSubarraysWhereBoundaryElementsAreMaximum — #3113](AC_FindTheNumberOfSubarraysWhereBoundaryElementsAreMaximum_LT3113/README.md)
-- [MaximumArrayHoppingScoreI — #3205](AD_MaximumArrayHoppingScoreI_LT3205/README.md)
-- [MaximumArrayHoppingScoreII — #3221](AE_MaximumArrayHoppingScoreII_LT3221/README.md)
-- [MinimumOperationsToMakeArrayEqualToTarget — #3229](AF_MinimumOperationsToMakeArrayEqualToTarget_LT3229/README.md)
-- [CountNonDecreasingSubarraysAfterKOperations — #3420](AG_CountNonDecreasingSubarraysAfterKOperations_LT3420/README.md)
-- [MaximumAndMinimumSumsOfAtMostSizeKSubarrays — #3430](AH_MaximumAndMinimumSumsOfAtMostSizeKSubarrays_LT3430/README.md)
-- [MakeArrayNonDecreasing — #3523](AI_MakeArrayNonDecreasing_LT3523/README.md)
-- [MinimumOperationsToConvertAllElementsToZero — #3542](AJ_MinimumOperationsToConvertAllElementsToZero_LT3542/README.md)
-- [SmallestSubarrayToSortInEverySlidingWindow — #3555](AK_SmallestSubarrayToSortInEverySlidingWindow_LT3555/README.md)
-- [CountBowlSubarrays — #3676](AL_CountBowlSubarrays_LT3676/README.md)
-- [CountGoodSubarrays — #3878](AM_CountGoodSubarrays_LT3878/README.md)
+- [BeautifulTowersII — #2866](BA_BeautifulTowersII_LT2866/README.md)
+- [FindMaximumNonDecreasingArrayLength — #2945](BB_FindMaximumNonDecreasingArrayLength_LT2945/README.md)
+- [FindTheNumberOfSubarraysWhereBoundaryElementsAreMaximum — #3113](BC_FindTheNumberOfSubarraysWhereBoundaryElementsAreMaximum_LT3113/README.md)
+- [MaximumArrayHoppingScoreI — #3205](BD_MaximumArrayHoppingScoreI_LT3205/README.md)
+- [MaximumArrayHoppingScoreII — #3221](BE_MaximumArrayHoppingScoreII_LT3221/README.md)
+- [MinimumOperationsToMakeArrayEqualToTarget — #3229](BF_MinimumOperationsToMakeArrayEqualToTarget_LT3229/README.md)
+- [CountNonDecreasingSubarraysAfterKOperations — #3420](BG_CountNonDecreasingSubarraysAfterKOperations_LT3420/README.md)
+- [MaximumAndMinimumSumsOfAtMostSizeKSubarrays — #3430](BH_MaximumAndMinimumSumsOfAtMostSizeKSubarrays_LT3430/README.md)
+- [MakeArrayNonDecreasing — #3523](BI_MakeArrayNonDecreasing_LT3523/README.md)
+- [MinimumOperationsToConvertAllElementsToZero — #3542](BJ_MinimumOperationsToConvertAllElementsToZero_LT3542/README.md)
+- [SmallestSubarrayToSortInEverySlidingWindow — #3555](BK_SmallestSubarrayToSortInEverySlidingWindow_LT3555/README.md)
+- [CountBowlSubarrays — #3676](BL_CountBowlSubarrays_LT3676/README.md)
+- [CountGoodSubarrays — #3878](BM_CountGoodSubarrays_LT3878/README.md)

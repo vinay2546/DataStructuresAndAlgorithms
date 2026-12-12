@@ -1,6 +1,6 @@
 # Parentheses And Validation
 
-**Stack problems:** 27
+**Problems:** 27
 
 ## Problems
 
@@ -30,4 +30,4 @@
 - [MaximumBalancedShipments — #3638](AX_MaximumBalancedShipments_LT3638/README.md)
 - [RemoveKBalancedSubstrings — #3703](AY_RemoveKBalancedSubstrings_LT3703/README.md)
 - [MinimumStringLengthAfterBalancedRemovals — #3746](AZ_MinimumStringLengthAfterBalancedRemovals_LT3746/README.md)
-- [EvaluateValidExpressions — #3749](AA_EvaluateValidExpressions_LT3749/README.md)
+- [EvaluateValidExpressions — #3749](BA_EvaluateValidExpressions_LT3749/README.md)
