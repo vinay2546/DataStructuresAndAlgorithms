@@ -1,36 +1,19 @@
 # Heap
 
-## Overview
+Categorized learning roadmap following Arrays naming.
 
-Add a concise overview of this section.
+**Problem placements: 148**
 
-## Contents
+## Categories
 
-Add links to the important topics, subdirectories, or implementations.
+- [A_MinMaxHeap](A_MinMaxHeap/README.md) — 4 problems
+- [B_TopK](B_TopK/README.md) — 5 problems
+- [C_MergeK](C_MergeK/README.md) — 3 problems
+- [D_Greedy](D_Greedy/README.md) — 6 problems
+- [E_Advanced](E_Advanced/README.md) — 3 problems
+- [F_PriorityQueueScheduling](F_PriorityQueueScheduling/README.md) — 14 problems
+- [G_StreamingAndMedian](G_StreamingAndMedian/README.md) — 6 problems
+- [H_OrderStatistics](H_OrderStatistics/README.md) — 43 problems
+- [I_HeapBasedGreedy](I_HeapBasedGreedy/README.md) — 4 problems
+- [J_AdvancedHeapApplications](J_AdvancedHeapApplications/README.md) — 60 problems
 
-## Notes
-
-Add learning notes or references relevant to this section.
-
-<!-- PROBLEM_TRACKER:START -->
-## Progress Overview — Heap
-
-**0 / 21 problem placements solved (0.0%)**
-
-🟩 Solved: 0 · 🟨 In Progress: 0 · ⬜ Not Started: 21
-
-This tracker is generated recursively. Update the **Status** field in an individual problem README.
-
-### Subdirectories
-
-| Directory | Total | Solved | In Progress | Not Started | Completion |
-|---|---:|---:|---:|---:|---:|
-| [Advanced](Advanced/README.md) | 3 | 0 | 0 | 3 | 0.0% |
-| [Greedy](Greedy/README.md) | 6 | 0 | 0 | 6 | 0.0% |
-| [MergeK](MergeK/README.md) | 3 | 0 | 0 | 3 | 0.0% |
-| [MinMaxHeap](MinMaxHeap/README.md) | 4 | 0 | 0 | 4 | 0.0% |
-| [TopK](TopK/README.md) | 5 | 0 | 0 | 5 | 0.0% |
-
-
-<sub>Counts are problem-folder placements, not unique LeetCode IDs. Intentional duplicates are counted wherever they appear.</sub>
-<!-- PROBLEM_TRACKER:END -->
