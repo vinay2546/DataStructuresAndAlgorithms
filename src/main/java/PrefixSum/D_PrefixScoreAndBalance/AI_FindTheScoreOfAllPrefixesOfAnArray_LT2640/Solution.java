@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2640: Find the Score of All Prefixes of an Array
-// PrefixSum / General
+package PrefixSum.D_PrefixScoreAndBalance.AI_FindTheScoreOfAllPrefixesOfAnArray_LT2640;
+
+// Placeholder — LeetCode 2640: Find The Score Of All Prefixes Of An Array
 
 class Solution {
 }

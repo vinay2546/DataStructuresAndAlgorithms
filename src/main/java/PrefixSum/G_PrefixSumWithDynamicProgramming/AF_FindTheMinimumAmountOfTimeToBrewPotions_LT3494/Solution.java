@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3494: Find the Minimum Amount of Time to Brew Potions
-// PrefixSum / General
+package PrefixSum.G_PrefixSumWithDynamicProgramming.AF_FindTheMinimumAmountOfTimeToBrewPotions_LT3494;
+
+// Placeholder — LeetCode 3494: Find The Minimum Amount Of Time To Brew Potions
 
 class Solution {
 }

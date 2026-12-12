@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2772: Apply Operations to Make All Array Elements Equal to Zero
-// PrefixSum / General
+package PrefixSum.B_PrefixHashing.AD_ApplyOperationsToMakeAllArrayElementsEqualToZero_LT2772;
+
+// Placeholder — LeetCode 2772: Apply Operations To Make All Array Elements Equal To Zero
 
 class Solution {
 }

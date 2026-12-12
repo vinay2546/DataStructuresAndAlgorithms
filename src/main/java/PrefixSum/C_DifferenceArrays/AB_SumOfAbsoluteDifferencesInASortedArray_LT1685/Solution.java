@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1685: Sum of Absolute Differences in a Sorted Array
-// PrefixSum / General
+package PrefixSum.C_DifferenceArrays.AB_SumOfAbsoluteDifferencesInASortedArray_LT1685;
+
+// Placeholder — LeetCode 1685: Sum Of Absolute Differences In ASorted Array
 
 class Solution {
 }
