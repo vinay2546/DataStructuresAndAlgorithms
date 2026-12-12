@@ -1,35 +1,18 @@
 # Stack
 
-## Overview
+Learning roadmap organized by stack problem-solving patterns.
 
-Add a concise overview of this section.
+## Categories
 
-## Contents
+- [A_Fundamentals](A_Fundamentals/README.md) — 5 problems
+- [B_MonotonicStack](B_MonotonicStack/README.md) — 4 problems
+- [C_Parsing](C_Parsing/README.md) — 4 problems
+- [D_Simulation](D_Simulation/README.md) — 4 problems
+- [E_ParenthesesAndValidation](E_ParenthesesAndValidation/README.md) — 27 problems
+- [F_MonotonicApplications](F_MonotonicApplications/README.md) — 39 problems
+- [G_StringAndSequenceStack](G_StringAndSequenceStack/README.md) — 13 problems
+- [H_StackBasedDesign](H_StackBasedDesign/README.md) — 5 problems
+- [I_SimulationAndGreedy](I_SimulationAndGreedy/README.md) — 14 problems
+- [J_AdvancedStackPatterns](J_AdvancedStackPatterns/README.md) — 7 problems
 
-Add links to the important topics, subdirectories, or implementations.
-
-## Notes
-
-Add learning notes or references relevant to this section.
-
-<!-- PROBLEM_TRACKER:START -->
-## Progress Overview — Stack
-
-**0 / 21 problem placements solved (0.0%)**
-
-🟩 Solved: 0 · 🟨 In Progress: 0 · ⬜ Not Started: 21
-
-This tracker is generated recursively. Update the **Status** field in an individual problem README.
-
-### Subdirectories
-
-| Directory | Total | Solved | In Progress | Not Started | Completion |
-|---|---:|---:|---:|---:|---:|
-| [Fundamentals](Fundamentals/README.md) | 4 | 0 | 0 | 4 | 0.0% |
-| [MonotonicStack](MonotonicStack/README.md) | 8 | 0 | 0 | 8 | 0.0% |
-| [Parsing](Parsing/README.md) | 5 | 0 | 0 | 5 | 0.0% |
-| [Simulation](Simulation/README.md) | 4 | 0 | 0 | 4 | 0.0% |
-
-
-<sub>Counts are problem-folder placements, not unique LeetCode IDs. Intentional duplicates are counted wherever they appear.</sub>
-<!-- PROBLEM_TRACKER:END -->
+**Additional catalog problems organized:** 105
