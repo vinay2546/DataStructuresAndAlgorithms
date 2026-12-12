@@ -15,9 +15,9 @@ Add learning notes or references relevant to this section.
 <!-- PROBLEM_TRACKER:START -->
 ## Progress Overview — main
 
-**75 / 4219 problem placements solved (1.8%)**
+**77 / 4219 problem placements solved (1.8%)**
 
-🟩 Solved: 75 · 🟨 In Progress: 0 · ⬜ Not Started: 4144
+🟩 Solved: 77 · 🟨 In Progress: 0 · ⬜ Not Started: 4142
 
 This tracker is generated recursively. Update the **Status** field in an individual problem README.
 
@@ -25,7 +25,7 @@ This tracker is generated recursively. Update the **Status** field in an individ
 
 | Directory | Total | Solved | In Progress | Not Started | Completion |
 |---|---:|---:|---:|---:|---:|
-| [java](java/README.md) | 4219 | 75 | 0 | 4144 | 1.8% |
+| [java](java/README.md) | 4219 | 77 | 0 | 4142 | 1.8% |
 
 
 <sub>Counts are problem-folder placements, not unique LeetCode IDs. Intentional duplicates are counted wherever they appear.</sub>

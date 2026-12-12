@@ -19,16 +19,16 @@ Build the project with Maven. The hierarchical progress tracker is generated aut
 <!-- PROBLEM_TRACKER:START -->
 ## DSA Progress Overview
 
-**75 / 4219 problem placements solved (1.8%)**
+**77 / 8438 problem placements solved (0.9%)**
 
-**Unique problems solved:** 71 (distinct LeetCode IDs)
+**Unique problems solved:** 72 (distinct LeetCode IDs)
 
-🟩 Solved: 75 · 🟨 In Progress: 0 · ⬜ Not Started: 4144
+🟩 Solved: 77 · 🟨 In Progress: 0 · ⬜ Not Started: 8361
 
 | Top-level Directory | Total | Solved | In Progress | Not Started | Completion |
 |---|---:|---:|---:|---:|---:|
 | [Algorithms](src/main/java/Algorithms/README.md) | 22 | 0 | 0 | 22 | 0.0% |
-| [Array](src/main/java/Array/README.md) | 351 | 31 | 0 | 320 | 8.8% |
+| [Array](src/main/java/Array/README.md) | 351 | 33 | 0 | 318 | 9.4% |
 | [Backtracking](src/main/java/Backtracking/README.md) | 52 | 0 | 0 | 52 | 0.0% |
 | [BinarySearch](src/main/java/BinarySearch/README.md) | 178 | 0 | 0 | 178 | 0.0% |
 | [BitManipulation](src/main/java/BitManipulation/README.md) | 63 | 0 | 0 | 63 | 0.0% |

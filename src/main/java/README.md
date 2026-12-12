@@ -15,9 +15,9 @@ Add learning notes or references relevant to this section.
 <!-- PROBLEM_TRACKER:START -->
 ## Progress Overview — java
 
-**75 / 4219 problem placements solved (1.8%)**
+**77 / 4219 problem placements solved (1.8%)**
 
-🟩 Solved: 75 · 🟨 In Progress: 0 · ⬜ Not Started: 4144
+🟩 Solved: 77 · 🟨 In Progress: 0 · ⬜ Not Started: 4142
 
 This tracker is generated recursively. Update the **Status** field in an individual problem README.
 
@@ -26,7 +26,7 @@ This tracker is generated recursively. Update the **Status** field in an individ
 | Directory | Total | Solved | In Progress | Not Started | Completion |
 |---|---:|---:|---:|---:|---:|
 | [Algorithms](Algorithms/README.md) | 22 | 0 | 0 | 22 | 0.0% |
-| [Array](Array/README.md) | 351 | 31 | 0 | 320 | 8.8% |
+| [Array](Array/README.md) | 351 | 33 | 0 | 318 | 9.4% |
 | [Backtracking](Backtracking/README.md) | 52 | 0 | 0 | 52 | 0.0% |
 | [BinarySearch](BinarySearch/README.md) | 178 | 0 | 0 | 178 | 0.0% |
 | [BitManipulation](BitManipulation/README.md) | 63 | 0 | 0 | 63 | 0.0% |

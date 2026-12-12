@@ -6,9 +6,9 @@ Array problems grouped under **Traversal**.
 <!-- PROBLEM_TRACKER:START -->
 ## Progress Overview — B_Traversal
 
-**9 / 10 problem placements solved (90.0%)**
+**10 / 10 problem placements solved (100.0%)**
 
-🟩 Solved: 9 · 🟨 In Progress: 0 · ⬜ Not Started: 1
+🟩 Solved: 10 · 🟨 In Progress: 0 · ⬜ Not Started: 0
 
 This tracker is generated recursively. Update the **Status** field in an individual problem README.
 
@@ -22,7 +22,7 @@ This tracker is generated recursively. Update the **Status** field in an individ
 | [Find Words That Can Be Formed By Characters — 1160](AD_FindWordsThatCanBeFormedByCharacters_LT1160/README.md) | #1160 | 🟩 Solved |
 | [Check If NAnd Its Double Exist — 1346](AE_CheckIfNAndItsDoubleExist_LT1346/README.md) | #1346 | 🟩 Solved |
 | [Valid Mountain Array — 941](AF_ValidMountainArray_LT941/README.md) | #941 | 🟩 Solved |
-| [Third Maximum Number — 414](AG_ThirdMaximumNumber_LT414/README.md) | #414 | ⬜ Not Started |
+| [Third Maximum Number — 414](AG_ThirdMaximumNumber_LT414/README.md) | #414 | 🟩 Solved |
 | [Maximum Number Of Words Found In Sentences — 2114](AH_MaximumNumberOfWordsFoundInSentences_LT2114/README.md) | #2114 | 🟩 Solved |
 | [Count Items Matching ARule — 1773](AI_CountItemsMatchingARule_LT1773/README.md) | #1773 | 🟩 Solved |
 | [Find The Difference Of Two Arrays — 2215](AJ_FindTheDifferenceOfTwoArrays_LT2215/README.md) | #2215 | 🟩 Solved |

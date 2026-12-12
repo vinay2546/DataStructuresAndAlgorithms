@@ -7,9 +7,9 @@ Array problems grouped under **BasicSearching**.
 <!-- PROBLEM_TRACKER:START -->
 ## Progress Overview — C_BasicSearching
 
-**6 / 9 problem placements solved (66.7%)**
+**7 / 9 problem placements solved (77.8%)**
 
-🟩 Solved: 6 · 🟨 In Progress: 0 · ⬜ Not Started: 3
+🟩 Solved: 7 · 🟨 In Progress: 0 · ⬜ Not Started: 2
 
 This tracker is generated recursively. Update the **Status** field in an individual problem README.
 
@@ -23,7 +23,7 @@ This tracker is generated recursively. Update the **Status** field in an individ
 | [Search A2DMatrix — 74](AD_SearchA2DMatrix_LT74/README.md) | #74 | 🟩 Solved |
 | [Search A2DMatrix II — 240](AE_SearchA2DMatrixII_LT240/README.md) | #240 | 🟩 Solved |
 | [Find Peak Element — 162](AF_FindPeakElement_LT162/README.md) | #162 | 🟩 Solved |
-| [Find The Distance Value Between Two Arrays — 1385](AG_FindTheDistanceValueBetweenTwoArrays_LT1385/README.md) | #1385 | ⬜ Not Started |
+| [Find The Distance Value Between Two Arrays — 1385](AG_FindTheDistanceValueBetweenTwoArrays_LT1385/README.md) | #1385 | 🟩 Solved |
 | [Find Smallest Letter Greater Than Target — 744](AH_FindSmallestLetterGreaterThanTarget_LT744/README.md) | #744 | ⬜ Not Started |
 | [Kth Missing Positive Number — 1539](AI_KthMissingPositiveNumber_LT1539/README.md) | #1539 | ⬜ Not Started |
 

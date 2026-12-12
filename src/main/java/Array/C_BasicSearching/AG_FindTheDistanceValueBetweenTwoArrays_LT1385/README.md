@@ -3,7 +3,7 @@
 **Data Structure:** Array  
 **Pattern:** BasicSearching  
 **LeetCode:** #1385  
-**Status:** Not Started
+**Status:** Solved
 
 ## Problem
 
