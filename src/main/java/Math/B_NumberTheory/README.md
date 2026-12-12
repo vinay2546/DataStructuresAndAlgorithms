@@ -1,6 +1,5 @@
-# NumberTheory
+# Number Theory
 
-**Topic:** Math  
 **Problems:** 27
 
 ## Problems
@@ -31,4 +30,4 @@
 - [CompletePrimeNumber — #3765](AX_CompletePrimeNumber_LT3765/README.md)
 - [LargestPrimeFromConsecutivePrimeSum — #3770](AY_LargestPrimeFromConsecutivePrimeSum_LT3770/README.md)
 - [SumOfPrimesBetweenNumberAndItsReverse — #3918](AZ_SumOfPrimesBetweenNumberAndItsReverse_LT3918/README.md)
-- [MaximizePairStrengthUsingGCD — #4010](AA_MaximizePairStrengthUsingGCD_LT4010/README.md)
+- [MaximizePairStrengthUsingGCD — #4010](BA_MaximizePairStrengthUsingGCD_LT4010/README.md)
