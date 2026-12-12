@@ -1,35 +1,16 @@
 # Queue
 
-## Overview
+Categorized learning roadmap following Arrays naming.
 
-Add a concise overview of this section.
+**Problem placements: 37**
 
-## Contents
+## Categories
 
-Add links to the important topics, subdirectories, or implementations.
+- [A_Fundamentals](A_Fundamentals/README.md) — 5 problems
+- [B_BFS](B_BFS/README.md) — 5 problems
+- [C_Deque](C_Deque/README.md) — 4 problems
+- [D_Design](D_Design/README.md) — 2 problems
+- [E_CircularQueueAndSimulation](E_CircularQueueAndSimulation/README.md) — 6 problems
+- [F_MonotonicDequeApplications](F_MonotonicDequeApplications/README.md) — 13 problems
+- [G_QueueAndSystemDesign](G_QueueAndSystemDesign/README.md) — 2 problems
 
-## Notes
-
-Add learning notes or references relevant to this section.
-
-<!-- PROBLEM_TRACKER:START -->
-## Progress Overview — Queue
-
-**0 / 16 problem placements solved (0.0%)**
-
-🟩 Solved: 0 · 🟨 In Progress: 0 · ⬜ Not Started: 16
-
-This tracker is generated recursively. Update the **Status** field in an individual problem README.
-
-### Subdirectories
-
-| Directory | Total | Solved | In Progress | Not Started | Completion |
-|---|---:|---:|---:|---:|---:|
-| [BFS](BFS/README.md) | 5 | 0 | 0 | 5 | 0.0% |
-| [Deque](Deque/README.md) | 4 | 0 | 0 | 4 | 0.0% |
-| [Design](Design/README.md) | 2 | 0 | 0 | 2 | 0.0% |
-| [Fundamentals](Fundamentals/README.md) | 5 | 0 | 0 | 5 | 0.0% |
-
-
-<sub>Counts are problem-folder placements, not unique LeetCode IDs. Intentional duplicates are counted wherever they appear.</sub>
-<!-- PROBLEM_TRACKER:END -->

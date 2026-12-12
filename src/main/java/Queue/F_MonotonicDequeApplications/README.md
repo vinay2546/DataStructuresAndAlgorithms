@@ -1,0 +1,19 @@
+# MonotonicDequeApplications
+
+**Problems:** 13
+
+## Problems
+
+- [MinimumNumberOfKConsecutiveBitFlips_LT995](AA_MinimumNumberOfKConsecutiveBitFlips_LT995/README.md)
+- [LongestIncreasingSubsequenceII_LT2407](AB_LongestIncreasingSubsequenceII_LT2407/README.md)
+- [MaximizeTheMinimumPoweredCity_LT2528](AC_MaximizeTheMinimumPoweredCity_LT2528/README.md)
+- [MinimumSumOfValuesByDividingArray_LT3117](AD_MinimumSumOfValuesByDividingArray_LT3117/README.md)
+- [MinimumOperationsToMakeBinaryArrayElementsEqualToOneI_LT3191](AE_MinimumOperationsToMakeBinaryArrayElementsEqualToOneI_LT3191/README.md)
+- [CountPartitionsWithMaxMinDifferenceAtMostK_LT3578](AF_CountPartitionsWithMaxMinDifferenceAtMostK_LT3578/README.md)
+- [CountPrimeGapBalancedSubarrays_LT3589](AG_CountPrimeGapBalancedSubarrays_LT3589/README.md)
+- [MinimumPartitionScore_LT3826](AH_MinimumPartitionScore_LT3826/README.md)
+- [CountSubarraysWithCostLessThanOrEqualToK_LT3835](AI_CountSubarraysWithCostLessThanOrEqualToK_LT3835/README.md)
+- [MinimumPartitionScoreII_LT3929](AJ_MinimumPartitionScoreII_LT3929/README.md)
+- [LexicographicallyMaximumMEXArray_LT3948](AK_LexicographicallyMaximumMEXArray_LT3948/README.md)
+- [MaximumSumOfMNonOverlappingSubarraysI_LT3956](AL_MaximumSumOfMNonOverlappingSubarraysI_LT3956/README.md)
+- [MaximumSumOfMNonOverlappingSubarraysII_LT3957](AM_MaximumSumOfMNonOverlappingSubarraysII_LT3957/README.md)
