@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2566: Maximum Difference by Remapping a Digit
-// Greedy / General
+package Greedy.B_SortingBasedGreedy.AR_MaximumDifferenceByRemappingADigit_LT2566;
+
+// Placeholder — LeetCode 2566: Maximum Difference By Remapping ADigit
 
 class Solution {
 }

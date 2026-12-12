@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3854: Minimum Operations to Make Array Parity Alternating
-// Greedy / General
+package Greedy.B_SortingBasedGreedy.CE_MinimumOperationsToMakeArrayParityAlternating_LT3854;
+
+// Placeholder — LeetCode 3854: Minimum Operations To Make Array Parity Alternating
 
 class Solution {
 }

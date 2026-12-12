@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3723: Maximize Sum of Squares of Digits
-// Greedy / General
+package Greedy.E_AdvancedGreedy.AG_MaximizeSumOfSquaresOfDigits_LT3723;
+
+// Placeholder — LeetCode 3723: Maximize Sum Of Squares Of Digits
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3993: Maximum Value of an Alternating Sequence
-// Greedy / General
+package Greedy.B_SortingBasedGreedy.CI_MaximumValueOfAnAlternatingSequence_LT3993;
+
+// Placeholder — LeetCode 3993: Maximum Value Of An Alternating Sequence
 
 class Solution {
 }

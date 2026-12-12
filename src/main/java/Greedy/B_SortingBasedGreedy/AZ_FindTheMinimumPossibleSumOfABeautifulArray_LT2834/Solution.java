@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2834: Find the Minimum Possible Sum of a Beautiful Array
-// Greedy / General
+package Greedy.B_SortingBasedGreedy.AZ_FindTheMinimumPossibleSumOfABeautifulArray_LT2834;
+
+// Placeholder — LeetCode 2834: Find The Minimum Possible Sum Of ABeautiful Array
 
 class Solution {
 }

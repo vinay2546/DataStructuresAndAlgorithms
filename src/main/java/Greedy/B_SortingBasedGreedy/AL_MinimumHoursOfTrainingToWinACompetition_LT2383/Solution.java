@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2383: Minimum Hours of Training to Win a Competition
-// Greedy / General
+package Greedy.B_SortingBasedGreedy.AL_MinimumHoursOfTrainingToWinACompetition_LT2383;
+
+// Placeholder — LeetCode 2383: Minimum Hours Of Training To Win ACompetition
 
 class Solution {
 }

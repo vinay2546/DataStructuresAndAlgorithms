@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2600: K Items With the Maximum Sum
-// Greedy / General
+package Greedy.B_SortingBasedGreedy.AV_KItemsWithTheMaximumSum_LT2600;
+
+// Placeholder — LeetCode 2600: KItems With The Maximum Sum
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3282: Reach End of Array With Max Score
-// Greedy / General
+package Greedy.E_AdvancedGreedy.AC_ReachEndOfArrayWithMaxScore_LT3282;
+
+// Placeholder — LeetCode 3282: Reach End Of Array With Max Score
 
 class Solution {
 }
