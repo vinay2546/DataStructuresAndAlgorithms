@@ -25,11 +25,11 @@ This tracker is generated recursively. Update the **Status** field in an individ
 
 | Directory | Total | Solved | In Progress | Not Started | Completion |
 |---|---:|---:|---:|---:|---:|
-| [Advanced](Advanced/README.md) | 4 | 0 | 0 | 4 | 0.0% |
-| [Frequency](Frequency/README.md) | 6 | 0 | 0 | 6 | 0.0% |
-| [Fundamentals](Fundamentals/README.md) | 6 | 0 | 0 | 6 | 0.0% |
-| [MappingDesign](MappingDesign/README.md) | 4 | 0 | 0 | 4 | 0.0% |
-| [PrefixHashing](PrefixHashing/README.md) | 5 | 0 | 0 | 5 | 0.0% |
+| [A_Fundamentals](A_Fundamentals/README.md) | 6 | 0 | 0 | 6 | 0.0% |
+| [B_Frequency](B_Frequency/README.md) | 6 | 0 | 0 | 6 | 0.0% |
+| [C_PrefixHashing](C_PrefixHashing/README.md) | 5 | 0 | 0 | 5 | 0.0% |
+| [D_MappingDesign](D_MappingDesign/README.md) | 4 | 0 | 0 | 4 | 0.0% |
+| [E_Advanced](E_Advanced/README.md) | 4 | 0 | 0 | 4 | 0.0% |
 
 
 <sub>Counts are problem-folder placements, not unique LeetCode IDs. Intentional duplicates are counted wherever they appear.</sub>
