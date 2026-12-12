@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2775: Undefined to Null
-// JavaScript / General
+package JavaScript.F_AdvancedJavaScript.AL_UndefinedToNull_LT2775;
+
+// Placeholder — LeetCode 2775: Undefined To Null
 
 class Solution {
 }

@@ -1,5 +1,6 @@
+package JavaScript.C_ClosuresAndHigherOrderFunctions.AB_MemoizeII_LT2630;
+
 // Placeholder — LeetCode 2630: Memoize II
-// JavaScript / General
 
 class Solution {
 }

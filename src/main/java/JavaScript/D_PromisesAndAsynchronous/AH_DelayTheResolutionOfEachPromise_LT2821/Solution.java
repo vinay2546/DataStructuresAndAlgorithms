@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2821: Delay the Resolution of Each Promise
-// JavaScript / General
+package JavaScript.D_PromisesAndAsynchronous.AH_DelayTheResolutionOfEachPromise_LT2821;
+
+// Placeholder — LeetCode 2821: Delay The Resolution Of Each Promise
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2628: JSON Deep Equal
-// JavaScript / General
+package JavaScript.E_ObjectsAndClasses.AB_JSONDeepEqual_LT2628;
+
+// Placeholder — LeetCode 2628: JSONDeep Equal
 
 class Solution {
 }
