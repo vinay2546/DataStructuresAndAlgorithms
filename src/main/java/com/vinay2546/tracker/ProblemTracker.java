@@ -10,10 +10,12 @@ import java.nio.file.attribute.BasicFileAttributes;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
+import java.util.Set;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
@@ -353,10 +355,18 @@ public final class ProblemTracker {
     }
 
     private String rootSection(List<Path> topLevel, Map<Path, List<Problem>> descendants) {
-        Counts counts = Counts.from(descendants.getOrDefault(root, List.of()));
+        List<Problem> allProblems = descendants.getOrDefault(root, List.of());
+        Counts counts = Counts.from(allProblems);
+        Set<String> uniqueSolvedIds = new HashSet<>();
+        for (Problem problem : allProblems) {
+            if (!"Solved".equals(problem.status())) continue;
+            Matcher matcher = PROBLEM_DIR.matcher(problem.folder().getFileName().toString());
+            if (matcher.matches()) uniqueSolvedIds.add(matcher.group(1).replaceFirst("^0+(?!$)", ""));
+        }
         List<String> lines = new ArrayList<>(List.of(
                 "## DSA Progress Overview", "",
                 "**" + counts.solved() + " / " + counts.total() + " problem placements solved (" + counts.percentage() + ")**", "",
+                "**Unique problems solved:** " + uniqueSolvedIds.size() + " (distinct LeetCode IDs)", "",
                 "🟩 Solved: " + counts.solved() + " · 🟨 In Progress: " + counts.inProgress()
                         + " · ⬜ Not Started: " + counts.notStarted(), "",
                 "| Top-level Directory | Total | Solved | In Progress | Not Started | Completion |",
