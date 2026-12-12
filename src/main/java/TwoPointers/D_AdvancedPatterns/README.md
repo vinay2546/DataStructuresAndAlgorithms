@@ -1,0 +1,41 @@
+# Advanced Patterns
+
+**Topic:** TwoPointers  
+**Problems:** 34
+
+## Problems
+
+- [Flatten2DVector — #251](AA_Flatten2DVector_LT251/README.md)
+- [SortTransformedArray — #360](AB_SortTransformedArray_LT360/README.md)
+- [LongestMountainInArray — #845](AC_LongestMountainInArray_LT845/README.md)
+- [AdvantageShuffle — #870](AD_AdvantageShuffle_LT870/README.md)
+- [BagOfTokens — #948](AE_BagOfTokens_LT948/README.md)
+- [PancakeSorting — #969](AF_PancakeSorting_LT969/README.md)
+- [MeetingScheduler — #1229](AG_MeetingScheduler_LT1229/README.md)
+- [TheKStrongestValuesInAnArray — #1471](AH_TheKStrongestValuesInAnArray_LT1471/README.md)
+- [GetTheMaximumScore — #1537](AI_GetTheMaximumScore_LT1537/README.md)
+- [ClosestSubsequenceSum — #1755](AJ_ClosestSubsequenceSum_LT1755/README.md)
+- [FaultySensor — #1826](AK_FaultySensor_LT1826/README.md)
+- [ProductOfTwoRunLengthEncodedArrays — #1868](AL_ProductOfTwoRunLengthEncodedArrays_LT1868/README.md)
+- [MaximumNumberOfPeopleThatCanBeCaughtInTag — #1989](AM_MaximumNumberOfPeopleThatCanBeCaughtInTag_LT1989/README.md)
+- [NumberOfSmoothDescentPeriodsOfAStock — #2110](AN_NumberOfSmoothDescentPeriodsOfAStock_LT2110/README.md)
+- [FindAllKDistantIndicesInAnArray — #2200](AO_FindAllKDistantIndicesInAnArray_LT2200/README.md)
+- [StrictlyPalindromicNumber — #2396](AP_StrictlyPalindromicNumber_LT2396/README.md)
+- [MaximumMatchingOfPlayersWithTrainers — #2410](AQ_MaximumMatchingOfPlayersWithTrainers_LT2410/README.md)
+- [MaximumEnemyFortsThatCanBeCaptured — #2511](AR_MaximumEnemyFortsThatCanBeCaptured_LT2511/README.md)
+- [FindTheArrayConcatenationValue — #2562](AS_FindTheArrayConcatenationValue_LT2562/README.md)
+- [MaximizeGreatnessOfAnArray — #2592](AT_MaximizeGreatnessOfAnArray_LT2592/README.md)
+- [FindIndicesWithIndexAndValueDifferenceI — #2903](AU_FindIndicesWithIndexAndValueDifferenceI_LT2903/README.md)
+- [FindIndicesWithIndexAndValueDifferenceII — #2905](AV_FindIndicesWithIndexAndValueDifferenceII_LT2905/README.md)
+- [DistributeElementsIntoTwoArraysI — #3069](AW_DistributeElementsIntoTwoArraysI_LT3069/README.md)
+- [FindTheIntegerAddedToArrayII — #3132](AX_FindTheIntegerAddedToArrayII_LT3132/README.md)
+- [MinimumAverageOfSmallestAndLargestElements — #3194](AY_MinimumAverageOfSmallestAndLargestElements_LT3194/README.md)
+- [MinimumCostForCuttingCakeI — #3218](AZ_MinimumCostForCuttingCakeI_LT3218/README.md)
+- [MaximumNumberOfMatchingIndicesAfterRightShifts — #3400](AA_MaximumNumberOfMatchingIndicesAfterRightShifts_LT3400/README.md)
+- [MaximumProductOfFirstAndLastElementsOfASubsequence — #3584](AB_MaximumProductOfFirstAndLastElementsOfASubsequence_LT3584/README.md)
+- [SortArrayByAbsoluteValue — #3667](AC_SortArrayByAbsoluteValue_LT3667/README.md)
+- [SubsequenceSumAfterCappingElements — #3685](AD_SubsequenceSumAfterCappingElements_LT3685/README.md)
+- [MaximumCaloriesBurntFromJumps — #3730](AE_MaximumCaloriesBurntFromJumps_LT3730/README.md)
+- [LexicographicallySmallestNegatedPermutationThatSumsToTarget — #3752](AF_LexicographicallySmallestNegatedPermutationThatSumsToTarget_LT3752/README.md)
+- [AggregateTwoTimeSeries — #4001](AG_AggregateTwoTimeSeries_LT4001/README.md)
+- [MinimumTotalPriceAfterApplyingDiscounts — #4014](AH_MinimumTotalPriceAfterApplyingDiscounts_LT4014/README.md)
