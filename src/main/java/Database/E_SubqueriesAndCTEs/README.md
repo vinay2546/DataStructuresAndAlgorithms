@@ -1,6 +1,5 @@
-# SubqueriesAndCTEs
+# Subqueries And CTEs
 
-**Topic:** Database  
 **Problems:** 29
 
 ## Problems
@@ -31,6 +30,6 @@
 - [ConsecutiveAvailableSeatsII — #3140](AX_ConsecutiveAvailableSeatsII_LT3140/README.md)
 - [SecondDayVerification — #3172](AY_SecondDayVerification_LT3172/README.md)
 - [PremierLeagueTableRanking — #3246](AZ_PremierLeagueTableRanking_LT3246/README.md)
-- [PremierLeagueTableRankingII — #3252](AA_PremierLeagueTableRankingII_LT3252/README.md)
-- [PremierLeagueTableRankingIII — #3322](AB_PremierLeagueTableRankingIII_LT3322/README.md)
-- [SecondHighestSalaryII — #3338](AC_SecondHighestSalaryII_LT3338/README.md)
+- [PremierLeagueTableRankingII — #3252](BA_PremierLeagueTableRankingII_LT3252/README.md)
+- [PremierLeagueTableRankingIII — #3322](BB_PremierLeagueTableRankingIII_LT3322/README.md)
+- [SecondHighestSalaryII — #3338](BC_SecondHighestSalaryII_LT3338/README.md)

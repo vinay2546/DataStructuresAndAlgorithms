@@ -1,6 +1,5 @@
-# JoinsAndRelationships
+# Joins And Relationships
 
-**Topic:** Database  
 **Problems:** 32
 
 ## Problems
@@ -31,9 +30,9 @@
 - [TheNumberOfSeniorsAndJuniorsToJoinTheCompanyII — #2010](AX_TheNumberOfSeniorsAndJuniorsToJoinTheCompanyII_LT2010/README.md)
 - [TheNumberOfRichCustomers — #2082](AY_TheNumberOfRichCustomers_LT2082/README.md)
 - [EmployeesWithDeductions — #2394](AZ_EmployeesWithDeductions_LT2394/README.md)
-- [CustomersWithStrictlyIncreasingPurchases — #2474](AA_CustomersWithStrictlyIncreasingPurchases_LT2474/README.md)
-- [CustomersWithMaximumNumberOfTransactionsOnConsecutiveDays — #2752](AB_CustomersWithMaximumNumberOfTransactionsOnConsecutiveDays_LT2752/README.md)
-- [EmployeesProjectAllocation — #3057](AC_EmployeesProjectAllocation_LT3057/README.md)
-- [FriendsWithNoMutualFriends — #3058](AD_FriendsWithNoMutualFriends_LT3058/README.md)
-- [EmployeeTaskDurationAndConcurrentTasks — #3156](AE_EmployeeTaskDurationAndConcurrentTasks_LT3156/README.md)
-- [CustomerPurchasingBehaviorAnalysis — #3230](AF_CustomerPurchasingBehaviorAnalysis_LT3230/README.md)
+- [CustomersWithStrictlyIncreasingPurchases — #2474](BA_CustomersWithStrictlyIncreasingPurchases_LT2474/README.md)
+- [CustomersWithMaximumNumberOfTransactionsOnConsecutiveDays — #2752](BB_CustomersWithMaximumNumberOfTransactionsOnConsecutiveDays_LT2752/README.md)
+- [EmployeesProjectAllocation — #3057](BC_EmployeesProjectAllocation_LT3057/README.md)
+- [FriendsWithNoMutualFriends — #3058](BD_FriendsWithNoMutualFriends_LT3058/README.md)
+- [EmployeeTaskDurationAndConcurrentTasks — #3156](BE_EmployeeTaskDurationAndConcurrentTasks_LT3156/README.md)
+- [CustomerPurchasingBehaviorAnalysis — #3230](BF_CustomerPurchasingBehaviorAnalysis_LT3230/README.md)

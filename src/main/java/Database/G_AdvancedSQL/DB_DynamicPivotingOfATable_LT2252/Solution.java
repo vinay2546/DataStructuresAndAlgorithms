@@ -1,0 +1,6 @@
+package Database.G_AdvancedSQL.DB_DynamicPivotingOfATable_LT2252;
+
+// Placeholder — LeetCode 2252: Dynamic Pivoting Of ATable
+
+class Solution {
+}

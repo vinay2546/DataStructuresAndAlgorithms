@@ -1,6 +1,5 @@
-# GroupingAndAggregations
+# Grouping And Aggregations
 
-**Topic:** Database  
 **Problems:** 30
 
 ## Problems
@@ -31,7 +30,7 @@
 - [NumberOfTimesADriverWasAPassenger — #2238](AX_NumberOfTimesADriverWasAPassenger_LT2238/README.md)
 - [TasksCountInTheWeekend — #2298](AY_TasksCountInTheWeekend_LT2298/README.md)
 - [NumberOfUniqueSubjectsTaughtByEachTeacher — #2356](AZ_NumberOfUniqueSubjectsTaughtByEachTeacher_LT2356/README.md)
-- [CountArtistOccurrencesOnSpotifyRankingList — #2669](AA_CountArtistOccurrencesOnSpotifyRankingList_LT2669/README.md)
-- [CountOccurrencesInText — #2738](AB_CountOccurrencesInText_LT2738/README.md)
-- [TotalTraveledDistance — #2837](AC_TotalTraveledDistance_LT2837/README.md)
-- [RollingAverageSteps — #2854](AD_RollingAverageSteps_LT2854/README.md)
+- [CountArtistOccurrencesOnSpotifyRankingList — #2669](BA_CountArtistOccurrencesOnSpotifyRankingList_LT2669/README.md)
+- [CountOccurrencesInText — #2738](BB_CountOccurrencesInText_LT2738/README.md)
+- [TotalTraveledDistance — #2837](BC_TotalTraveledDistance_LT2837/README.md)
+- [RollingAverageSteps — #2854](BD_RollingAverageSteps_LT2854/README.md)
