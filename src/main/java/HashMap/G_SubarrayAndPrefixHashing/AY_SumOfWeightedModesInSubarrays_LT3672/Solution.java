@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3672: Sum of Weighted Modes in Subarrays
-// HashMap / General
+package HashMap.G_SubarrayAndPrefixHashing.AY_SumOfWeightedModesInSubarrays_LT3672;
+
+// Placeholder — LeetCode 3672: Sum Of Weighted Modes In Subarrays
 
 class Solution {
 }

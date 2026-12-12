@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 992: Subarrays with K Different Integers
-// HashMap / General
+package HashMap.G_SubarrayAndPrefixHashing.AF_SubarraysWithKDifferentIntegers_LT992;
+
+// Placeholder — LeetCode 992: Subarrays With KDifferent Integers
 
 class Solution {
 }

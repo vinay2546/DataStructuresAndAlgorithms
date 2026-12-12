@@ -1,5 +1,6 @@
+package HashMap.H_StringAndPatternHashing.DR_PasswordStrength_LT3941;
+
 // Placeholder — LeetCode 3941: Password Strength
-// HashMap / General
 
 class Solution {
 }

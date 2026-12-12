@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3551: Minimum Swaps to Sort by Digit Sum
-// HashMap / General
+package HashMap.G_SubarrayAndPrefixHashing.AT_MinimumSwapsToSortByDigitSum_LT3551;
+
+// Placeholder — LeetCode 3551: Minimum Swaps To Sort By Digit Sum
 
 class Solution {
 }

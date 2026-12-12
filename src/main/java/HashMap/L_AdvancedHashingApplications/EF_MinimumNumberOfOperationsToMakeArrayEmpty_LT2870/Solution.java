@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2870: Minimum Number of Operations to Make Array Empty
-// HashMap / General
+package HashMap.L_AdvancedHashingApplications.EF_MinimumNumberOfOperationsToMakeArrayEmpty_LT2870;
+
+// Placeholder — LeetCode 2870: Minimum Number Of Operations To Make Array Empty
 
 class Solution {
 }

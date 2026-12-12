@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1418: Display Table of Food Orders in a Restaurant
-// HashMap / General
+package HashMap.L_AdvancedHashingApplications.BE_DisplayTableOfFoodOrdersInARestaurant_LT1418;
+
+// Placeholder — LeetCode 1418: Display Table Of Food Orders In ARestaurant
 
 class Solution {
 }

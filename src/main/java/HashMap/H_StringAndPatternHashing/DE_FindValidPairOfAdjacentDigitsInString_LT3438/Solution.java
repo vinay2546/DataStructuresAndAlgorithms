@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3438: Find Valid Pair of Adjacent Digits in String
-// HashMap / General
+package HashMap.H_StringAndPatternHashing.DE_FindValidPairOfAdjacentDigitsInString_LT3438;
+
+// Placeholder — LeetCode 3438: Find Valid Pair Of Adjacent Digits In String
 
 class Solution {
 }

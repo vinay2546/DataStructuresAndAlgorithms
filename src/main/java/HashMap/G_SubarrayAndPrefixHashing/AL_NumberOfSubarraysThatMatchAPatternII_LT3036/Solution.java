@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3036: Number of Subarrays That Match a Pattern II
-// HashMap / General
+package HashMap.G_SubarrayAndPrefixHashing.AL_NumberOfSubarraysThatMatchAPatternII_LT3036;
+
+// Placeholder — LeetCode 3036: Number Of Subarrays That Match APattern II
 
 class Solution {
 }

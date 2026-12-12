@@ -1,5 +1,6 @@
+package HashMap.L_AdvancedHashingApplications.BY_LongestCommonSubsequenceBetweenSortedArrays_LT1940;
+
 // Placeholder — LeetCode 1940: Longest Common Subsequence Between Sorted Arrays
-// HashMap / General
 
 class Solution {
 }

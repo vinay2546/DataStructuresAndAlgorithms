@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 833: Find And Replace in String
-// HashMap / General
+package HashMap.H_StringAndPatternHashing.AP_FindAndReplaceInString_LT833;
+
+// Placeholder — LeetCode 833: Find And Replace In String
 
 class Solution {
 }

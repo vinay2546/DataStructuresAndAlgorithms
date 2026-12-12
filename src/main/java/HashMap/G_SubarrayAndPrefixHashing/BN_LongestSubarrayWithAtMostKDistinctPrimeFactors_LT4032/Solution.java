@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 4032: Longest Subarray With at Most K Distinct Prime Factors
-// HashMap / General
+package HashMap.G_SubarrayAndPrefixHashing.BN_LongestSubarrayWithAtMostKDistinctPrimeFactors_LT4032;
+
+// Placeholder — LeetCode 4032: Longest Subarray With At Most KDistinct Prime Factors
 
 class Solution {
 }

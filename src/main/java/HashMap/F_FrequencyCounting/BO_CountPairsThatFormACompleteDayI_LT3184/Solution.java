@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3184: Count Pairs That Form a Complete Day I
-// HashMap / General
+package HashMap.F_FrequencyCounting.BO_CountPairsThatFormACompleteDayI_LT3184;
+
+// Placeholder — LeetCode 3184: Count Pairs That Form AComplete Day I
 
 class Solution {
 }

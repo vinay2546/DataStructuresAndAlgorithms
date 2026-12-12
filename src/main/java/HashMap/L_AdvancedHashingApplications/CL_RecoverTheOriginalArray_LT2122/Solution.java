@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2122: Recover the Original Array
-// HashMap / General
+package HashMap.L_AdvancedHashingApplications.CL_RecoverTheOriginalArray_LT2122;
+
+// Placeholder — LeetCode 2122: Recover The Original Array
 
 class Solution {
 }

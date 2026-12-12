@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2025: Maximum Number of Ways to Partition an Array
-// HashMap / General
+package HashMap.L_AdvancedHashingApplications.CE_MaximumNumberOfWaysToPartitionAnArray_LT2025;
+
+// Placeholder — LeetCode 2025: Maximum Number Of Ways To Partition An Array
 
 class Solution {
 }

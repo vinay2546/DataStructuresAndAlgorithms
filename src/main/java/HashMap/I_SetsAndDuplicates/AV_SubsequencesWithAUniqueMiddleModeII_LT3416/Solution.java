@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3416: Subsequences with a Unique Middle Mode II
-// HashMap / General
+package HashMap.I_SetsAndDuplicates.AV_SubsequencesWithAUniqueMiddleModeII_LT3416;
+
+// Placeholder — LeetCode 3416: Subsequences With AUnique Middle Mode II
 
 class Solution {
 }

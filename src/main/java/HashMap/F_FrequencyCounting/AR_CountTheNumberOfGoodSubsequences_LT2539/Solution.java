@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2539: Count the Number of Good Subsequences
-// HashMap / General
+package HashMap.F_FrequencyCounting.AR_CountTheNumberOfGoodSubsequences_LT2539;
+
+// Placeholder — LeetCode 2539: Count The Number Of Good Subsequences
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2840: Check if Strings Can be Made Equal With Operations II
-// HashMap / General
+package HashMap.H_StringAndPatternHashing.CC_CheckIfStringsCanBeMadeEqualWithOperationsII_LT2840;
+
+// Placeholder — LeetCode 2840: Check If Strings Can Be Made Equal With Operations II
 
 class Solution {
 }

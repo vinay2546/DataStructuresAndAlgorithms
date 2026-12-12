@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2295: Replace Elements in an Array
-// HashMap / General
+package HashMap.L_AdvancedHashingApplications.CY_ReplaceElementsInAnArray_LT2295;
+
+// Placeholder — LeetCode 2295: Replace Elements In An Array
 
 class Solution {
 }

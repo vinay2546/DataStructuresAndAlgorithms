@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3237: Alt and Tab Simulation
-// HashMap / General
+package HashMap.L_AdvancedHashingApplications.EW_AltAndTabSimulation_LT3237;
+
+// Placeholder — LeetCode 3237: Alt And Tab Simulation
 
 class Solution {
 }

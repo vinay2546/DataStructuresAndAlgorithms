@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 923: 3Sum With Multiplicity
-// HashMap / General
+package HashMap.G_SubarrayAndPrefixHashing.AE_SumWithMultiplicity_LT923;
+
+// Placeholder — LeetCode 923: Sum With Multiplicity
 
 class Solution {
 }

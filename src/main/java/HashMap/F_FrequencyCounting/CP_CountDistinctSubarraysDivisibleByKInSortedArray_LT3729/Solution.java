@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3729: Count Distinct Subarrays Divisible by K in Sorted Array
-// HashMap / General
+package HashMap.F_FrequencyCounting.CP_CountDistinctSubarraysDivisibleByKInSortedArray_LT3729;
+
+// Placeholder — LeetCode 3729: Count Distinct Subarrays Divisible By KIn Sorted Array
 
 class Solution {
 }

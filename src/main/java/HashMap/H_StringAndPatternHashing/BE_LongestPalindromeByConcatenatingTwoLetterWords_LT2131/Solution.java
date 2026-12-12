@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2131: Longest Palindrome by Concatenating Two Letter Words
-// HashMap / General
+package HashMap.H_StringAndPatternHashing.BE_LongestPalindromeByConcatenatingTwoLetterWords_LT2131;
+
+// Placeholder — LeetCode 2131: Longest Palindrome By Concatenating Two Letter Words
 
 class Solution {
 }

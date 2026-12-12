@@ -1,5 +1,6 @@
+package HashMap.L_AdvancedHashingApplications.DS_FormSmallestNumberFromTwoDigitArrays_LT2605;
+
 // Placeholder — LeetCode 2605: Form Smallest Number From Two Digit Arrays
-// HashMap / General
 
 class Solution {
 }

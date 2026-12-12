@@ -1,5 +1,6 @@
+package HashMap.H_StringAndPatternHashing.BP_CheckDistancesBetweenSameLetters_LT2399;
+
 // Placeholder — LeetCode 2399: Check Distances Between Same Letters
-// HashMap / General
 
 class Solution {
 }

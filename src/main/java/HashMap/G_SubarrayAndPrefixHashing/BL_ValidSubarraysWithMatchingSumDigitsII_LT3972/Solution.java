@@ -1,5 +1,6 @@
+package HashMap.G_SubarrayAndPrefixHashing.BL_ValidSubarraysWithMatchingSumDigitsII_LT3972;
+
 // Placeholder — LeetCode 3972: Valid Subarrays With Matching Sum Digits II
-// HashMap / General
 
 class Solution {
 }

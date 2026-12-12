@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1296: Divide Array in Sets of K Consecutive Numbers
-// HashMap / General
+package HashMap.L_AdvancedHashingApplications.AY_DivideArrayInSetsOfKConsecutiveNumbers_LT1296;
+
+// Placeholder — LeetCode 1296: Divide Array In Sets Of KConsecutive Numbers
 
 class Solution {
 }

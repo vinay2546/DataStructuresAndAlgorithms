@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3712: Sum of Elements With Frequency Divisible by K
-// HashMap / General
+package HashMap.F_FrequencyCounting.CO_SumOfElementsWithFrequencyDivisibleByK_LT3712;
+
+// Placeholder — LeetCode 3712: Sum Of Elements With Frequency Divisible By K
 
 class Solution {
 }

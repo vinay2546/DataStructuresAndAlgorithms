@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1657: Determine if Two Strings Are Close
-// HashMap / General
+package HashMap.H_StringAndPatternHashing.AN_DetermineIfTwoStringsAreClose_LT1657;
+
+// Placeholder — LeetCode 1657: Determine If Two Strings Are Close
 
 class Solution {
 }

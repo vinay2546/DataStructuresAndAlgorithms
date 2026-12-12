@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1512: Number of Good Pairs
-// HashMap / General
+package HashMap.J_GroupingAndMapping.AG_NumberOfGoodPairs_LT1512;
+
+// Placeholder — LeetCode 1512: Number Of Good Pairs
 
 class Solution {
 }

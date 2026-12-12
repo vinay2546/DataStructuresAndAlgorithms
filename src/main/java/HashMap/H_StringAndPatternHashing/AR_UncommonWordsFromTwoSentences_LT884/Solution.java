@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 884: Uncommon Words from Two Sentences
-// HashMap / General
+package HashMap.H_StringAndPatternHashing.AR_UncommonWordsFromTwoSentences_LT884;
+
+// Placeholder — LeetCode 884: Uncommon Words From Two Sentences
 
 class Solution {
 }

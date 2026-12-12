@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3046: Split the Array
-// HashMap / General
+package HashMap.L_AdvancedHashingApplications.EO_SplitTheArray_LT3046;
+
+// Placeholder — LeetCode 3046: Split The Array
 
 class Solution {
 }

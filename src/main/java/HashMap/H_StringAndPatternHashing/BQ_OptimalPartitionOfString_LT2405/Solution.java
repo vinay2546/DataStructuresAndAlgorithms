@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2405: Optimal Partition of String
-// HashMap / General
+package HashMap.H_StringAndPatternHashing.BQ_OptimalPartitionOfString_LT2405;
+
+// Placeholder — LeetCode 2405: Optimal Partition Of String
 
 class Solution {
 }

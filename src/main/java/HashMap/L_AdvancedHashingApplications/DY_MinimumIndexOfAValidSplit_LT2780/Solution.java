@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2780: Minimum Index of a Valid Split
-// HashMap / General
+package HashMap.L_AdvancedHashingApplications.DY_MinimumIndexOfAValidSplit_LT2780;
+
+// Placeholder — LeetCode 2780: Minimum Index Of AValid Split
 
 class Solution {
 }

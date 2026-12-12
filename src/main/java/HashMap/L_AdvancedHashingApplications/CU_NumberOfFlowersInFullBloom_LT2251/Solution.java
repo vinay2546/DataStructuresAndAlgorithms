@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2251: Number of Flowers in Full Bloom
-// HashMap / General
+package HashMap.L_AdvancedHashingApplications.CU_NumberOfFlowersInFullBloom_LT2251;
+
+// Placeholder — LeetCode 2251: Number Of Flowers In Full Bloom
 
 class Solution {
 }

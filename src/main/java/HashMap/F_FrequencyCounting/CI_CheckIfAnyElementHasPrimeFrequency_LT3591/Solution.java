@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3591: Check if Any Element Has Prime Frequency
-// HashMap / General
+package HashMap.F_FrequencyCounting.CI_CheckIfAnyElementHasPrimeFrequency_LT3591;
+
+// Placeholder — LeetCode 3591: Check If Any Element Has Prime Frequency
 
 class Solution {
 }

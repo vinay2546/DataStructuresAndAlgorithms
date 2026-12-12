@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2107: Number of Unique Flavors After Sharing K Candies
-// HashMap / General
+package HashMap.I_SetsAndDuplicates.AK_NumberOfUniqueFlavorsAfterSharingKCandies_LT2107;
+
+// Placeholder — LeetCode 2107: Number Of Unique Flavors After Sharing KCandies
 
 class Solution {
 }

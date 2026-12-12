@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3581: Count Odd Letters from Number
-// HashMap / General
+package HashMap.F_FrequencyCounting.CG_CountOddLettersFromNumber_LT3581;
+
+// Placeholder — LeetCode 3581: Count Odd Letters From Number
 
 class Solution {
 }

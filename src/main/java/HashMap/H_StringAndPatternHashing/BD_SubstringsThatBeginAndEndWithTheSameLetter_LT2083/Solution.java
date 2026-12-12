@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2083: Substrings That Begin and End With the Same Letter
-// HashMap / General
+package HashMap.H_StringAndPatternHashing.BD_SubstringsThatBeginAndEndWithTheSameLetter_LT2083;
+
+// Placeholder — LeetCode 2083: Substrings That Begin And End With The Same Letter
 
 class Solution {
 }
