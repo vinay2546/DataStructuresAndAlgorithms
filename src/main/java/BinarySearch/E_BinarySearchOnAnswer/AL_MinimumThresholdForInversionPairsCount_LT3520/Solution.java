@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3520: Minimum Threshold for Inversion Pairs Count
-// BinarySearch / General
+package BinarySearch.E_BinarySearchOnAnswer.AL_MinimumThresholdForInversionPairsCount_LT3520;
+
+// Placeholder — LeetCode 3520: Minimum Threshold For Inversion Pairs Count
 
 class Solution {
 }

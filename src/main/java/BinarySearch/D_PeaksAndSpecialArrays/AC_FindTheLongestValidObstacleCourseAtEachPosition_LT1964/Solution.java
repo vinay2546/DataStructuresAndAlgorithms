@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1964: Find the Longest Valid Obstacle Course at Each Position
-// BinarySearch / General
+package BinarySearch.D_PeaksAndSpecialArrays.AC_FindTheLongestValidObstacleCourseAtEachPosition_LT1964;
+
+// Placeholder — LeetCode 1964: Find The Longest Valid Obstacle Course At Each Position
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3231: Minimum Number of Increasing Subsequence to Be Removed
-// BinarySearch / General
+package BinarySearch.H_SubsequencesAndDP.AK_MinimumNumberOfIncreasingSubsequenceToBeRemoved_LT3231;
+
+// Placeholder — LeetCode 3231: Minimum Number Of Increasing Subsequence To Be Removed
 
 class Solution {
 }

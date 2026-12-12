@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 540: Single Element in a Sorted Array
-// BinarySearch / General
+package BinarySearch.A_Fundamentals.AF_SingleElementInASortedArray_LT540;
+
+// Placeholder — LeetCode 540: Single Element In ASorted Array
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3288: Length of the Longest Increasing Path
-// BinarySearch / General
+package BinarySearch.D_PeaksAndSpecialArrays.AG_LengthOfTheLongestIncreasingPath_LT3288;
+
+// Placeholder — LeetCode 3288: Length Of The Longest Increasing Path
 
 class Solution {
 }

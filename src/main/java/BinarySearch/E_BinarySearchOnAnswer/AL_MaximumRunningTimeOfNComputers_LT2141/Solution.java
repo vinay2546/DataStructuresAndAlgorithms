@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2141: Maximum Running Time of N Computers
-// BinarySearch / General
+package BinarySearch.E_BinarySearchOnAnswer.AL_MaximumRunningTimeOfNComputers_LT2141;
+
+// Placeholder — LeetCode 2141: Maximum Running Time Of NComputers
 
 class Solution {
 }

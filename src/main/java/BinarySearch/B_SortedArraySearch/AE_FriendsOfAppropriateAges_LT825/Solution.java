@@ -1,5 +1,6 @@
+package BinarySearch.B_SortedArraySearch.AE_FriendsOfAppropriateAges_LT825;
+
 // Placeholder — LeetCode 825: Friends Of Appropriate Ages
-// BinarySearch / General
 
 class Solution {
 }

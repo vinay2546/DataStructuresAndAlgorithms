@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2941: Maximum GCD-Sum of a Subarray
-// BinarySearch / General
+package BinarySearch.G_PrefixSumsAndRangeQueries.AE_MaximumGCDSumOfASubarray_LT2941;
+
+// Placeholder — LeetCode 2941: Maximum GCDSum Of ASubarray
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2779: Maximum Beauty of an Array After Applying Operation
-// BinarySearch / General
+package BinarySearch.E_BinarySearchOnAnswer.AX_MaximumBeautyOfAnArrayAfterApplyingOperation_LT2779;
+
+// Placeholder — LeetCode 2779: Maximum Beauty Of An Array After Applying Operation
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2594: Minimum Time to Repair Cars
-// BinarySearch / General
+package BinarySearch.E_BinarySearchOnAnswer.AU_MinimumTimeToRepairCars_LT2594;
+
+// Placeholder — LeetCode 2594: Minimum Time To Repair Cars
 
 class Solution {
 }

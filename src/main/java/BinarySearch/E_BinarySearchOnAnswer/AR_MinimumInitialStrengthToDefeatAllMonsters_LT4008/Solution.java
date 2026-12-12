@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 4008: Minimum Initial Strength to Defeat All Monsters
-// BinarySearch / General
+package BinarySearch.E_BinarySearchOnAnswer.AR_MinimumInitialStrengthToDefeatAllMonsters_LT4008;
+
+// Placeholder — LeetCode 4008: Minimum Initial Strength To Defeat All Monsters
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2448: Minimum Cost to Make Array Equal
-// BinarySearch / General
+package BinarySearch.E_BinarySearchOnAnswer.AP_MinimumCostToMakeArrayEqual_LT2448;
+
+// Placeholder — LeetCode 2448: Minimum Cost To Make Array Equal
 
 class Solution {
 }

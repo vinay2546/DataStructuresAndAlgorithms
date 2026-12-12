@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2064: Minimized Maximum of Products Distributed to Any Store
-// BinarySearch / General
+package BinarySearch.E_BinarySearchOnAnswer.AJ_MinimizedMaximumOfProductsDistributedToAnyStore_LT2064;
+
+// Placeholder — LeetCode 2064: Minimized Maximum Of Products Distributed To Any Store
 
 class Solution {
 }

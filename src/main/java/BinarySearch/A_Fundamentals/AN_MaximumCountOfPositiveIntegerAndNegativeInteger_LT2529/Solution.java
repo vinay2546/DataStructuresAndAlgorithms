@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2529: Maximum Count of Positive Integer and Negative Integer
-// BinarySearch / General
+package BinarySearch.A_Fundamentals.AN_MaximumCountOfPositiveIntegerAndNegativeInteger_LT2529;
+
+// Placeholder — LeetCode 2529: Maximum Count Of Positive Integer And Negative Integer
 
 class Solution {
 }

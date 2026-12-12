@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3824: Minimum K to Reduce Array Within Limit
-// BinarySearch / General
+package BinarySearch.E_BinarySearchOnAnswer.AP_MinimumKToReduceArrayWithinLimit_LT3824;
+
+// Placeholder — LeetCode 3824: Minimum KTo Reduce Array Within Limit
 
 class Solution {
 }

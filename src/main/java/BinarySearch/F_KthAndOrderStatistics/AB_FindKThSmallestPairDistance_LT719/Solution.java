@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 719: Find K-th Smallest Pair Distance
-// BinarySearch / General
+package BinarySearch.F_KthAndOrderStatistics.AB_FindKThSmallestPairDistance_LT719;
+
+// Placeholder — LeetCode 719: Find KTh Smallest Pair Distance
 
 class Solution {
 }
