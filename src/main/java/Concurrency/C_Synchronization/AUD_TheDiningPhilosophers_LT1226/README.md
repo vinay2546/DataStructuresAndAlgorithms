@@ -1,4 +1,4 @@
-# AUD_The Dining Philosophers — 1226
+# The Dining Philosophers — 1226
 
 **Data Structure:** Concurrency  
 **Pattern:** Synchronization  
@@ -7,7 +7,7 @@
 
 ## Problem
 
-[View on LeetCode](https://leetcode.com/problemset/)
+[View on LeetCode](https://leetcode.com/problems/the-dining-philosophers/).
 
 ## Approach
 

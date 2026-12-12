@@ -1,4 +1,4 @@
-# ASY_Fizz Buzz Multithreaded — 1195
+# Fizz Buzz Multithreaded — 1195
 
 **Data Structure:** Concurrency  
 **Pattern:** Concurrent Execution  
@@ -7,7 +7,7 @@
 
 ## Problem
 
-[View on LeetCode](https://leetcode.com/problemset/)
+[View on LeetCode](https://leetcode.com/problems/fizz-buzz-multithreaded/).
 
 ## Approach
 

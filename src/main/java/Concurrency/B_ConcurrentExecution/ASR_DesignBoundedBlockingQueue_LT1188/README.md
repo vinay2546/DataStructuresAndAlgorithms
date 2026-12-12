@@ -1,4 +1,4 @@
-# ASR_Design Bounded Blocking Queue — 1188
+# Design Bounded Blocking Queue — 1188
 
 **Data Structure:** Concurrency  
 **Pattern:** Concurrent Execution  
@@ -7,7 +7,7 @@
 
 ## Problem
 
-[View on LeetCode](https://leetcode.com/problemset/)
+[View on LeetCode](https://leetcode.com/problems/design-bounded-blocking-queue/).
 
 ## Approach
 

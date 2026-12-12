@@ -1,4 +1,4 @@
-# APX_Print Zero Even Odd — 1116
+# Print Zero Even Odd — 1116
 
 **Data Structure:** Concurrency  
 **Pattern:** Thread Coordination  
@@ -7,7 +7,7 @@
 
 ## Problem
 
-[View on LeetCode](https://leetcode.com/problemset/)
+[View on LeetCode](https://leetcode.com/problems/print-zero-even-odd/).
 
 ## Approach
 

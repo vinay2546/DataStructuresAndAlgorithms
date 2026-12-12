@@ -1,4 +1,4 @@
-# APV_Print In Order — 1114
+# Print in Order — 1114
 
 **Data Structure:** Concurrency  
 **Pattern:** Thread Coordination  
@@ -7,7 +7,7 @@
 
 ## Problem
 
-[View on LeetCode](https://leetcode.com/problemset/)
+[View on LeetCode](https://leetcode.com/problems/print-in-order/).
 
 ## Approach
 

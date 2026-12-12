@@ -1,4 +1,4 @@
-# APY_Building H2O — 1117
+# Building H2O — 1117
 
 **Data Structure:** Concurrency  
 **Pattern:** Thread Coordination  
@@ -7,7 +7,7 @@
 
 ## Problem
 
-[View on LeetCode](https://leetcode.com/problemset/)
+[View on LeetCode](https://leetcode.com/problems/building-h2o/).
 
 ## Approach
 

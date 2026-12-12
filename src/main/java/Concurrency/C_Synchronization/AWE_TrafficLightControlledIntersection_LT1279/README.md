@@ -1,4 +1,4 @@
-# AWE_Traffic Light Controlled Intersection — 1279
+# Traffic Light Controlled Intersection — 1279
 
 **Data Structure:** Concurrency  
 **Pattern:** Synchronization  
@@ -7,7 +7,7 @@
 
 ## Problem
 
-[View on LeetCode](https://leetcode.com/problemset/)
+[View on LeetCode](https://leetcode.com/problems/traffic-light-controlled-intersection/).
 
 ## Approach
 

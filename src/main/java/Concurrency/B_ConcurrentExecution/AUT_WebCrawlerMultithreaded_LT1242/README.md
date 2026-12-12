@@ -1,4 +1,4 @@
-# AUT_Web Crawler Multithreaded — 1242
+# Web Crawler Multithreaded — 1242
 
 **Data Structure:** Concurrency  
 **Pattern:** Concurrent Execution  
@@ -7,7 +7,7 @@
 
 ## Problem
 
-[View on LeetCode](https://leetcode.com/problemset/)
+[View on LeetCode](https://leetcode.com/problems/web-crawler-multithreaded/).
 
 ## Approach
 

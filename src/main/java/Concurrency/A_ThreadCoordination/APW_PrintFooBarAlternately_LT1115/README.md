@@ -1,4 +1,4 @@
-# APW_Print Foo Bar Alternately — 1115
+# Print FooBar Alternately — 1115
 
 **Data Structure:** Concurrency  
 **Pattern:** Thread Coordination  
@@ -7,7 +7,7 @@
 
 ## Problem
 
-[View on LeetCode](https://leetcode.com/problemset/)
+[View on LeetCode](https://leetcode.com/problems/print-foobar-alternately/).
 
 ## Approach
 
