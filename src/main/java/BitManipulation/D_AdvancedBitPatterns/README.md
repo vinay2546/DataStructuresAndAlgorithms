@@ -1,6 +1,5 @@
-# AdvancedBitPatterns
+# Advanced Bit Patterns
 
-**Topic:** BitManipulation  
 **Problems:** 27
 
 ## Problems
@@ -31,4 +30,4 @@
 - [CountBinaryPalindromicNumbers — #3677](AX_CountBinaryPalindromicNumbers_LT3677/README.md)
 - [FindNthSmallestIntegerWithKOneBits — #3821](AY_FindNthSmallestIntegerWithKOneBits_LT3821/README.md)
 - [CountMonobitIntegers — #3827](AZ_CountMonobitIntegers_LT3827/README.md)
-- [ExactlyOneConsecutiveSetBitsPair — #3950](AA_ExactlyOneConsecutiveSetBitsPair_LT3950/README.md)
+- [ExactlyOneConsecutiveSetBitsPair — #3950](BA_ExactlyOneConsecutiveSetBitsPair_LT3950/README.md)
