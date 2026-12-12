@@ -25,10 +25,10 @@ This tracker is generated recursively. Update the **Status** field in an individ
 
 | Directory | Total | Solved | In Progress | Not Started | Completion |
 |---|---:|---:|---:|---:|---:|
-| [A_BFS](A_BFS/README.md) | 5 | 0 | 0 | 5 | 0.0% |
-| [B_Deque](B_Deque/README.md) | 4 | 0 | 0 | 4 | 0.0% |
-| [C_Design](C_Design/README.md) | 2 | 0 | 0 | 2 | 0.0% |
-| [D_Fundamentals](D_Fundamentals/README.md) | 5 | 0 | 0 | 5 | 0.0% |
+| [A_Fundamentals](A_Fundamentals/README.md) | 5 | 0 | 0 | 5 | 0.0% |
+| [B_BFS](B_BFS/README.md) | 5 | 0 | 0 | 5 | 0.0% |
+| [C_Deque](C_Deque/README.md) | 4 | 0 | 0 | 4 | 0.0% |
+| [D_Design](D_Design/README.md) | 2 | 0 | 0 | 2 | 0.0% |
 
 
 <sub>Counts are problem-folder placements, not unique LeetCode IDs. Intentional duplicates are counted wherever they appear.</sub>
