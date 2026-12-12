@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3191: Minimum Operations to Make Binary Array Elements Equal to One I
-// Queue / General
+package Queue.F_MonotonicDequeApplications.AE_MinimumOperationsToMakeBinaryArrayElementsEqualToOneI_LT3191;
+
+// Placeholder — LeetCode 3191: Minimum Operations To Make Binary Array Elements Equal To One I
 
 class Solution {
 }
