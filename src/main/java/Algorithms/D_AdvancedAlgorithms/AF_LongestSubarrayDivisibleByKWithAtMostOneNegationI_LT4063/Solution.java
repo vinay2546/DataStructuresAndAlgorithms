@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 4063: Longest Subarray Divisible by K with At Most One Negation I
-// Algorithms / General
+package Algorithms.D_AdvancedAlgorithms.AF_LongestSubarrayDivisibleByKWithAtMostOneNegationI_LT4063;
+
+// Placeholder — LeetCode 4063: Longest Subarray Divisible By KWith At Most One Negation I
 
 class Solution {
 }

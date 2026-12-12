@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 4069: Best Time to Buy and Sell Stock with Cooldown II
-// Algorithms / General
+package Algorithms.D_AdvancedAlgorithms.AJ_BestTimeToBuyAndSellStockWithCooldownII_LT4069;
+
+// Placeholder — LeetCode 4069: Best Time To Buy And Sell Stock With Cooldown II
 
 class Solution {
 }
