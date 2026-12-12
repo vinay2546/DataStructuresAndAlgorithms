@@ -1,5 +1,6 @@
+package Stack.I_SimulationAndGreedy.AL_RobotCollisions_LT2751;
+
 // Placeholder — LeetCode 2751: Robot Collisions
-// Stack / General
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2211: Count Collisions on a Road
-// Stack / General
+package Stack.I_SimulationAndGreedy.AK_CountCollisionsOnARoad_LT2211;
+
+// Placeholder — LeetCode 2211: Count Collisions On ARoad
 
 class Solution {
 }
