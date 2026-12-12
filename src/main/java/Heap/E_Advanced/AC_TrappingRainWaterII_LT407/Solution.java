@@ -1,4 +1,4 @@
-package Heap.Advanced.AC_TrappingRainWaterII_LT407;
+package Heap.E_Advanced.AC_TrappingRainWaterII_LT407;
 
 // Placeholder — LeetCode 407: TrappingRainWaterII
 
