@@ -1,6 +1,5 @@
-# AdvancedGreedy
+# Advanced Greedy
 
-**Topic:** Greedy  
 **Problems:** 34
 
 ## Problems
@@ -31,11 +30,11 @@
 - [MinimizeLengthOfArrayUsingOperations — #3012](AX_MinimizeLengthOfArrayUsingOperations_LT3012/README.md)
 - [MinimizeOROfRemainingElementsUsingOperations — #3022](AY_MinimizeOROfRemainingElementsUsingOperations_LT3022/README.md)
 - [AppleRedistributionIntoBoxes — #3074](AZ_AppleRedistributionIntoBoxes_LT3074/README.md)
-- [MaximizeHappinessOfSelectedChildren — #3075](AA_MaximizeHappinessOfSelectedChildren_LT3075/README.md)
-- [ApplyOperationsToMakeSumOfArrayGreaterThanOrEqualToK — #3091](AB_ApplyOperationsToMakeSumOfArrayGreaterThanOrEqualToK_LT3091/README.md)
-- [ReachEndOfArrayWithMaxScore — #3282](AC_ReachEndOfArrayWithMaxScore_LT3282/README.md)
-- [MaximizeTheTotalHeightOfUniqueTowers — #3301](AD_MaximizeTheTotalHeightOfUniqueTowers_LT3301/README.md)
-- [EatPizzas — #3457](AE_EatPizzas_LT3457/README.md)
-- [TransformArrayToAllEqualElements — #3576](AF_TransformArrayToAllEqualElements_LT3576/README.md)
-- [MaximizeSumOfSquaresOfDigits — #3723](AG_MaximizeSumOfSquaresOfDigits_LT3723/README.md)
-- [MaximizeExpressionOfThreeElements — #3745](AH_MaximizeExpressionOfThreeElements_LT3745/README.md)
+- [MaximizeHappinessOfSelectedChildren — #3075](BA_MaximizeHappinessOfSelectedChildren_LT3075/README.md)
+- [ApplyOperationsToMakeSumOfArrayGreaterThanOrEqualToK — #3091](BB_ApplyOperationsToMakeSumOfArrayGreaterThanOrEqualToK_LT3091/README.md)
+- [ReachEndOfArrayWithMaxScore — #3282](BC_ReachEndOfArrayWithMaxScore_LT3282/README.md)
+- [MaximizeTheTotalHeightOfUniqueTowers — #3301](BD_MaximizeTheTotalHeightOfUniqueTowers_LT3301/README.md)
+- [EatPizzas — #3457](BE_EatPizzas_LT3457/README.md)
+- [TransformArrayToAllEqualElements — #3576](BF_TransformArrayToAllEqualElements_LT3576/README.md)
+- [MaximizeSumOfSquaresOfDigits — #3723](BG_MaximizeSumOfSquaresOfDigits_LT3723/README.md)
+- [MaximizeExpressionOfThreeElements — #3745](BH_MaximizeExpressionOfThreeElements_LT3745/README.md)
