@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1515: Best Position for a Service Centre
-// Math / General
+package Math.G_AdvancedMath.AI_BestPositionForAServiceCentre_LT1515;
+
+// Placeholder — LeetCode 1515: Best Position For AService Centre
 
 class Solution {
 }

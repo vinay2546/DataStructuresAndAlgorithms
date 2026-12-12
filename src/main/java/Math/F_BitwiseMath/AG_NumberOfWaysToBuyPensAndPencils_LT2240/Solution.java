@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2240: Number of Ways to Buy Pens and Pencils
-// Math / General
+package Math.F_BitwiseMath.AG_NumberOfWaysToBuyPensAndPencils_LT2240;
+
+// Placeholder — LeetCode 2240: Number Of Ways To Buy Pens And Pencils
 
 class Solution {
 }

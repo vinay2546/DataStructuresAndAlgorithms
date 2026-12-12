@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1780: Check if Number is a Sum of Powers of Three
-// Math / General
+package Math.C_ModularArithmetic.AB_CheckIfNumberIsASumOfPowersOfThree_LT1780;
+
+// Placeholder — LeetCode 1780: Check If Number Is ASum Of Powers Of Three
 
 class Solution {
 }

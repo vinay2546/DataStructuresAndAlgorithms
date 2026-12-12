@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3855: Sum of K-Digit Numbers in a Range
-// Math / General
+package Math.G_AdvancedMath.CQ_SumOfKDigitNumbersInARange_LT3855;
+
+// Placeholder — LeetCode 3855: Sum Of KDigit Numbers In ARange
 
 class Solution {
 }

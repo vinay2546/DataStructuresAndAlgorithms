@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1317: Convert Integer to the Sum of Two No-Zero Integers
-// Math / General
+package Math.G_AdvancedMath.AG_ConvertIntegerToTheSumOfTwoNoZeroIntegers_LT1317;
+
+// Placeholder — LeetCode 1317: Convert Integer To The Sum Of Two No Zero Integers
 
 class Solution {
 }

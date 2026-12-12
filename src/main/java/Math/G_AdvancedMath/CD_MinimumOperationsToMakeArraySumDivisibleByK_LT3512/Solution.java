@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3512: Minimum Operations to Make Array Sum Divisible by K
-// Math / General
+package Math.G_AdvancedMath.CD_MinimumOperationsToMakeArraySumDivisibleByK_LT3512;
+
+// Placeholder — LeetCode 3512: Minimum Operations To Make Array Sum Divisible By K
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3001: Minimum Moves to Capture The Queen
-// Math / General
+package Math.G_AdvancedMath.BP_MinimumMovesToCaptureTheQueen_LT3001;
+
+// Placeholder — LeetCode 3001: Minimum Moves To Capture The Queen
 
 class Solution {
 }

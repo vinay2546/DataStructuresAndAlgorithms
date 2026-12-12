@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2535: Difference Between Element Sum and Digit Sum of an Array
-// Math / General
+package Math.F_BitwiseMath.AI_DifferenceBetweenElementSumAndDigitSumOfAnArray_LT2535;
+
+// Placeholder — LeetCode 2535: Difference Between Element Sum And Digit Sum Of An Array
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1017: Convert to Base -2
-// Math / General
+package Math.G_AdvancedMath.AS_ConvertToBase2_LT1017;
+
+// Placeholder — LeetCode 1017: Convert To Base2
 
 class Solution {
 }

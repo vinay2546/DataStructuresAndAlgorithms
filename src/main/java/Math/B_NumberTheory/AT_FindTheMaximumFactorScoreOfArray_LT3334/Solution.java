@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3334: Find the Maximum Factor Score of Array
-// Math / General
+package Math.B_NumberTheory.AT_FindTheMaximumFactorScoreOfArray_LT3334;
+
+// Placeholder — LeetCode 3334: Find The Maximum Factor Score Of Array
 
 class Solution {
 }

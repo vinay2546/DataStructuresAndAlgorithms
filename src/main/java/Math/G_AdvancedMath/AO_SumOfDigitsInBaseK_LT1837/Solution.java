@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1837: Sum of Digits in Base K
-// Math / General
+package Math.G_AdvancedMath.AO_SumOfDigitsInBaseK_LT1837;
+
+// Placeholder — LeetCode 1837: Sum Of Digits In Base K
 
 class Solution {
 }

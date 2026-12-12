@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2849: Determine if a Cell Is Reachable at a Given Time
-// Math / General
+package Math.G_AdvancedMath.BN_DetermineIfACellIsReachableAtAGivenTime_LT2849;
+
+// Placeholder — LeetCode 2849: Determine If ACell Is Reachable At AGiven Time
 
 class Solution {
 }

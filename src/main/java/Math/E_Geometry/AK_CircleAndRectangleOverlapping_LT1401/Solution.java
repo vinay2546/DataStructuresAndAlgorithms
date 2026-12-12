@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1401: Circle and Rectangle Overlapping
-// Math / General
+package Math.E_Geometry.AK_CircleAndRectangleOverlapping_LT1401;
+
+// Placeholder — LeetCode 1401: Circle And Rectangle Overlapping
 
 class Solution {
 }

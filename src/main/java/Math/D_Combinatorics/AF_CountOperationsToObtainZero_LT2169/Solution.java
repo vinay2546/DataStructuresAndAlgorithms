@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2169: Count Operations to Obtain Zero
-// Math / General
+package Math.D_Combinatorics.AF_CountOperationsToObtainZero_LT2169;
+
+// Placeholder — LeetCode 2169: Count Operations To Obtain Zero
 
 class Solution {
 }

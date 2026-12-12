@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1276: Number of Burgers with No Waste of Ingredients
-// Math / General
+package Math.G_AdvancedMath.AF_NumberOfBurgersWithNoWasteOfIngredients_LT1276;
+
+// Placeholder — LeetCode 1276: Number Of Burgers With No Waste Of Ingredients
 
 class Solution {
 }
