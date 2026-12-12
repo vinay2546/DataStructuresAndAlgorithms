@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3524: Find X Value of Array I
-// DynamicProgramming / General
+package DynamicProgramming.N_AdvancedStateTransitions.AP_FindXValueOfArrayI_LT3524;
+
+// Placeholder — LeetCode 3524: Find XValue Of Array I
 
 class Solution {
 }

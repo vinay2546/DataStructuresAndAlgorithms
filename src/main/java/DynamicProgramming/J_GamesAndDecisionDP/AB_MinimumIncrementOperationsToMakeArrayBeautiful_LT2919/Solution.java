@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2919: Minimum Increment Operations to Make Array Beautiful
-// DynamicProgramming / General
+package DynamicProgramming.J_GamesAndDecisionDP.AB_MinimumIncrementOperationsToMakeArrayBeautiful_LT2919;
+
+// Placeholder — LeetCode 2919: Minimum Increment Operations To Make Array Beautiful
 
 class Solution {
 }

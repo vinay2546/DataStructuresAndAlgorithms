@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3317: Find the Number of Possible Ways for an Event
-// DynamicProgramming / General
+package DynamicProgramming.K_CountingAndCombinatorialDP.AI_FindTheNumberOfPossibleWaysForAnEvent_LT3317;
+
+// Placeholder — LeetCode 3317: Find The Number Of Possible Ways For An Event
 
 class Solution {
 }

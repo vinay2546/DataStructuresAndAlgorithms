@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2912: Number of Ways to Reach Destination in the Grid
-// DynamicProgramming / General
+package DynamicProgramming.C_TwoDimensionalDP.AG_NumberOfWaysToReachDestinationInTheGrid_LT2912;
+
+// Placeholder — LeetCode 2912: Number Of Ways To Reach Destination In The Grid
 
 class Solution {
 }

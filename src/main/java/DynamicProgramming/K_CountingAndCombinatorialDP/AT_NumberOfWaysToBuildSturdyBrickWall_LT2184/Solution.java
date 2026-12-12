@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2184: Number of Ways to Build Sturdy Brick Wall
-// DynamicProgramming / General
+package DynamicProgramming.K_CountingAndCombinatorialDP.AT_NumberOfWaysToBuildSturdyBrickWall_LT2184;
+
+// Placeholder — LeetCode 2184: Number Of Ways To Build Sturdy Brick Wall
 
 class Solution {
 }

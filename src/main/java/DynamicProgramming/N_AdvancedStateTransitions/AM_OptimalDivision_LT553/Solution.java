@@ -1,5 +1,6 @@
+package DynamicProgramming.N_AdvancedStateTransitions.AM_OptimalDivision_LT553;
+
 // Placeholder — LeetCode 553: Optimal Division
-// DynamicProgramming / General
 
 class Solution {
 }

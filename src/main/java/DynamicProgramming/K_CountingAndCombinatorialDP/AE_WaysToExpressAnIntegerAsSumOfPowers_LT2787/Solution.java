@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2787: Ways to Express an Integer as Sum of Powers
-// DynamicProgramming / General
+package DynamicProgramming.K_CountingAndCombinatorialDP.AE_WaysToExpressAnIntegerAsSumOfPowers_LT2787;
+
+// Placeholder — LeetCode 2787: Ways To Express An Integer As Sum Of Powers
 
 class Solution {
 }

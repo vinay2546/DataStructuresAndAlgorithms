@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3700: Number of ZigZag Arrays II
-// DynamicProgramming / General
+package DynamicProgramming.N_AdvancedStateTransitions.AT_NumberOfZigZagArraysII_LT3700;
+
+// Placeholder — LeetCode 3700: Number Of Zig Zag Arrays II
 
 class Solution {
 }

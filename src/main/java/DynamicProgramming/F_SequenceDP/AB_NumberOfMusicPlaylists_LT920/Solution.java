@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 920: Number of Music Playlists
-// DynamicProgramming / General
+package DynamicProgramming.F_SequenceDP.AB_NumberOfMusicPlaylists_LT920;
+
+// Placeholder — LeetCode 920: Number Of Music Playlists
 
 class Solution {
 }

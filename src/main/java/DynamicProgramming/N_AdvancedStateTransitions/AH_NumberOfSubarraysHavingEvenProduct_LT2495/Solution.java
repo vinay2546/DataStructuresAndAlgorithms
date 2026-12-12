@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2495: Number of Subarrays Having Even Product
-// DynamicProgramming / General
+package DynamicProgramming.N_AdvancedStateTransitions.AH_NumberOfSubarraysHavingEvenProduct_LT2495;
+
+// Placeholder — LeetCode 2495: Number Of Subarrays Having Even Product
 
 class Solution {
 }

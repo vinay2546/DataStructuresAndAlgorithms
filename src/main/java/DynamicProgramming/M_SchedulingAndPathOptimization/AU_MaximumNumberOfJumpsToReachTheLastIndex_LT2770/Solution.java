@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2770: Maximum Number of Jumps to Reach the Last Index
-// DynamicProgramming / General
+package DynamicProgramming.M_SchedulingAndPathOptimization.AU_MaximumNumberOfJumpsToReachTheLastIndex_LT2770;
+
+// Placeholder — LeetCode 2770: Maximum Number Of Jumps To Reach The Last Index
 
 class Solution {
 }
