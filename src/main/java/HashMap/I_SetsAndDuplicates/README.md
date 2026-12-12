@@ -1,0 +1,35 @@
+# SetsAndDuplicates
+
+**Problems:** 29
+
+## Problems
+
+- [RepeatedDNASequences_LT187](AA_RepeatedDNASequences_LT187/README.md)
+- [InsertDeleteGetRandomO1DuplicatesAllowed_LT381](AB_InsertDeleteGetRandomO1DuplicatesAllowed_LT381/README.md)
+- [FindDuplicateFileInSystem_LT609](AC_FindDuplicateFileInSystem_LT609/README.md)
+- [UniqueEmailAddresses_LT929](AD_UniqueEmailAddresses_LT929/README.md)
+- [NRepeatedElementInSize2NArray_LT961](AE_NRepeatedElementInSize2NArray_LT961/README.md)
+- [LargestUniqueNumber_LT1133](AF_LargestUniqueNumber_LT1133/README.md)
+- [IntersectionOfThreeSortedArrays_LT1213](AG_IntersectionOfThreeSortedArrays_LT1213/README.md)
+- [LeastNumberOfUniqueIntegersAfterKRemovals_LT1481](AH_LeastNumberOfUniqueIntegersAfterKRemovals_LT1481/README.md)
+- [MakingFileNamesUnique_LT1487](AI_MakingFileNamesUnique_LT1487/README.md)
+- [LongestSubsequenceRepeatedKTimes_LT2014](AJ_LongestSubsequenceRepeatedKTimes_LT2014/README.md)
+- [NumberOfUniqueFlavorsAfterSharingKCandies_LT2107](AK_NumberOfUniqueFlavorsAfterSharingKCandies_LT2107/README.md)
+- [IntersectionOfMultipleArrays_LT2248](AL_IntersectionOfMultipleArrays_LT2248/README.md)
+- [NumberOfDistinctAverages_LT2465](AM_NumberOfDistinctAverages_LT2465/README.md)
+- [DistinctPrimeFactorsOfProductOfArray_LT2521](AN_DistinctPrimeFactorsOfProductOfArray_LT2521/README.md)
+- [SmallestMissingNonNegativeIntegerAfterOperations_LT2598](AO_SmallestMissingNonNegativeIntegerAfterOperations_LT2598/README.md)
+- [FindTheDistinctDifferenceArray_LT2670](AP_FindTheDistinctDifferenceArray_LT2670/README.md)
+- [MaximumNumberOfIntersectionsOnTheChart_LT3009](AQ_MaximumNumberOfIntersectionsOnTheChart_LT3009/README.md)
+- [FindTheMedianOfTheUniquenessArray_LT3134](AR_FindTheMedianOfTheUniquenessArray_LT3134/README.md)
+- [FindTheNumberOfDistinctColorsAmongTheBalls_LT3160](AS_FindTheNumberOfDistinctColorsAmongTheBalls_LT3160/README.md)
+- [SubsequencesWithAUniqueMiddleModeI_LT3395](AT_SubsequencesWithAUniqueMiddleModeI_LT3395/README.md)
+- [MinimumNumberOfOperationsToMakeElementsInArrayDistinct_LT3396](AU_MinimumNumberOfOperationsToMakeElementsInArrayDistinct_LT3396/README.md)
+- [SubsequencesWithAUniqueMiddleModeII_LT3416](AV_SubsequencesWithAUniqueMiddleModeII_LT3416/README.md)
+- [FindTheLargestAlmostMissingInteger_LT3471](AW_FindTheLargestAlmostMissingInteger_LT3471/README.md)
+- [Unique3DigitEvenNumbers_LT3483](AX_Unique3DigitEvenNumbers_LT3483/README.md)
+- [SmallestMissingMultipleOfK_LT3718](AY_SmallestMissingMultipleOfK_LT3718/README.md)
+- [FindMissingElements_LT3731](AZ_FindMissingElements_LT3731/README.md)
+- [MinimumNumberOfOperationsToHaveDistinctElements_LT3779](AA_MinimumNumberOfOperationsToHaveDistinctElements_LT3779/README.md)
+- [UniqueEmailGroups_LT3860](AB_UniqueEmailGroups_LT3860/README.md)
+- [FirstUniqueEvenElement_LT3866](AC_FirstUniqueEvenElement_LT3866/README.md)
