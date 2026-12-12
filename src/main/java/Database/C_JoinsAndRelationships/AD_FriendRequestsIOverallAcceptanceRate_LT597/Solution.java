@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 597: Friend Requests I: Overall Acceptance Rate
-// Database / General
+package Database.C_JoinsAndRelationships.AD_FriendRequestsIOverallAcceptanceRate_LT597;
+
+// Placeholder — LeetCode 597: Friend Requests IOverall Acceptance Rate
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3832: Find Users with Persistent Behavior Patterns
-// Database / General
+package Database.B_FilteringAndSorting.CX_FindUsersWithPersistentBehaviorPatterns_LT3832;
+
+// Placeholder — LeetCode 3832: Find Users With Persistent Behavior Patterns
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3601: Find Drivers with Improved Fuel Efficiency
-// Database / General
+package Database.B_FilteringAndSorting.CM_FindDriversWithImprovedFuelEfficiency_LT3601;
+
+// Placeholder — LeetCode 3601: Find Drivers With Improved Fuel Efficiency
 
 class Solution {
 }

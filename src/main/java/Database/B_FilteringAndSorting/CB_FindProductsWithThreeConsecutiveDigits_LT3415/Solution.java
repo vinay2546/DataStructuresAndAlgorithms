@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3415: Find Products with Three Consecutive Digits 
-// Database / General
+package Database.B_FilteringAndSorting.CB_FindProductsWithThreeConsecutiveDigits_LT3415;
+
+// Placeholder — LeetCode 3415: Find Products With Three Consecutive Digits
 
 class Solution {
 }

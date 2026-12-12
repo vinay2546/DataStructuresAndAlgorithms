@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1715: Count Apples and Oranges
-// Database / General
+package Database.D_GroupingAndAggregations.AL_CountApplesAndOranges_LT1715;
+
+// Placeholder — LeetCode 1715: Count Apples And Oranges
 
 class Solution {
 }

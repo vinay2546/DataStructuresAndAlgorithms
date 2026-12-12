@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 596: Classes With at Least 5 Students
-// Database / General
+package Database.G_AdvancedSQL.AL_ClassesWithAtLeast5Students_LT596;
+
+// Placeholder — LeetCode 596: Classes With At Least5 Students
 
 class Solution {
 }

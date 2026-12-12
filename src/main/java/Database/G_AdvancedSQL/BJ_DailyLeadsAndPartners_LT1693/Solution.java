@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1693: Daily Leads and Partners
-// Database / General
+package Database.G_AdvancedSQL.BJ_DailyLeadsAndPartners_LT1693;
+
+// Placeholder — LeetCode 1693: Daily Leads And Partners
 
 class Solution {
 }

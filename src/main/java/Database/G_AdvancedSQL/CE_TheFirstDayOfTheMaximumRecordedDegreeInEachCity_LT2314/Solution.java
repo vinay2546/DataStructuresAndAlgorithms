@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2314: The First Day of the Maximum Recorded Degree in Each City
-// Database / General
+package Database.G_AdvancedSQL.CE_TheFirstDayOfTheMaximumRecordedDegreeInEachCity_LT2314;
+
+// Placeholder — LeetCode 2314: The First Day Of The Maximum Recorded Degree In Each City
 
 class Solution {
 }

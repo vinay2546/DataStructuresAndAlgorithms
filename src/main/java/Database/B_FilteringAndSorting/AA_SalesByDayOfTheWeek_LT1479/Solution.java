@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1479: Sales by Day of the Week
-// Database / General
+package Database.B_FilteringAndSorting.AA_SalesByDayOfTheWeek_LT1479;
+
+// Placeholder — LeetCode 1479: Sales By Day Of The Week
 
 class Solution {
 }

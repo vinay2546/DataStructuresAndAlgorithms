@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2199: Finding the Topic of Each Post
-// Database / General
+package Database.B_FilteringAndSorting.AZ_FindingTheTopicOfEachPost_LT2199;
+
+// Placeholder — LeetCode 2199: Finding The Topic Of Each Post
 
 class Solution {
 }

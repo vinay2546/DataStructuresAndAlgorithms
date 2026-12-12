@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1336: Number of Transactions per Visit
-// Database / General
+package Database.D_GroupingAndAggregations.AE_NumberOfTransactionsPerVisit_LT1336;
+
+// Placeholder — LeetCode 1336: Number Of Transactions Per Visit
 
 class Solution {
 }

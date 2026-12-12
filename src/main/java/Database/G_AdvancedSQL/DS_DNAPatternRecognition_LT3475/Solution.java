@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3475: DNA Pattern Recognition 
-// Database / General
+package Database.G_AdvancedSQL.DS_DNAPatternRecognition_LT3475;
+
+// Placeholder — LeetCode 3475: DNAPattern Recognition
 
 class Solution {
 }

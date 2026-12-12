@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3626: Find Stores with Inventory Imbalance
-// Database / General
+package Database.B_FilteringAndSorting.CP_FindStoresWithInventoryImbalance_LT3626;
+
+// Placeholder — LeetCode 3626: Find Stores With Inventory Imbalance
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 602: Friend Requests II: Who Has the Most Friends
-// Database / General
+package Database.C_JoinsAndRelationships.AE_FriendRequestsIIWhoHasTheMostFriends_LT602;
+
+// Placeholder — LeetCode 602: Friend Requests IIWho Has The Most Friends
 
 class Solution {
 }

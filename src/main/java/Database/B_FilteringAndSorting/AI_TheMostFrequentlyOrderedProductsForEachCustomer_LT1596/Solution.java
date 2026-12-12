@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1596: The Most Frequently Ordered Products for Each Customer
-// Database / General
+package Database.B_FilteringAndSorting.AI_TheMostFrequentlyOrderedProductsForEachCustomer_LT1596;
+
+// Placeholder — LeetCode 1596: The Most Frequently Ordered Products For Each Customer
 
 class Solution {
 }

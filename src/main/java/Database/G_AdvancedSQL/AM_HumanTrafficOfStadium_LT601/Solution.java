@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 601: Human Traffic of Stadium
-// Database / General
+package Database.G_AdvancedSQL.AM_HumanTrafficOfStadium_LT601;
+
+// Placeholder — LeetCode 601: Human Traffic Of Stadium
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2004: The Number of Seniors and Juniors to Join the Company
-// Database / General
+package Database.C_JoinsAndRelationships.AW_TheNumberOfSeniorsAndJuniorsToJoinTheCompany_LT2004;
+
+// Placeholder — LeetCode 2004: The Number Of Seniors And Juniors To Join The Company
 
 class Solution {
 }
