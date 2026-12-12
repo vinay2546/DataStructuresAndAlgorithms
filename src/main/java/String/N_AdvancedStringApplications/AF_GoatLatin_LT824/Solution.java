@@ -1,6 +1,0 @@
-package String.N_AdvancedStringApplications.AF_GoatLatin_LT824;
-
-// Placeholder — LeetCode 824: Goat Latin
-
-class Solution {
-}
