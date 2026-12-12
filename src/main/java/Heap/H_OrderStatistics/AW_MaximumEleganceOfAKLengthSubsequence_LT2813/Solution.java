@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2813: Maximum Elegance of a K-Length Subsequence
-// Heap / General
+package Heap.H_OrderStatistics.AW_MaximumEleganceOfAKLengthSubsequence_LT2813;
+
+// Placeholder — LeetCode 2813: Maximum Elegance Of AKLength Subsequence
 
 class Solution {
 }

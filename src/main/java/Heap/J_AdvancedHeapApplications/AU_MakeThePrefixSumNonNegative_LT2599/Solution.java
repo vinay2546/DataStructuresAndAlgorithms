@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2599: Make the Prefix Sum Non-negative
-// Heap / General
+package Heap.J_AdvancedHeapApplications.AU_MakeThePrefixSumNonNegative_LT2599;
+
+// Placeholder — LeetCode 2599: Make The Prefix Sum Non Negative
 
 class Solution {
 }

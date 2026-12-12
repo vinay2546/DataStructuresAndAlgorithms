@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3049: Earliest Second to Mark Indices II
-// Heap / General
+package Heap.J_AdvancedHeapApplications.AY_EarliestSecondToMarkIndicesII_LT3049;
+
+// Placeholder — LeetCode 3049: Earliest Second To Mark Indices II
 
 class Solution {
 }

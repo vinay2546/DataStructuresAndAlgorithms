@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3763: Maximum Total Sum with Threshold Constraints
-// Heap / General
+package Heap.H_OrderStatistics.AL_MaximumTotalSumWithThresholdConstraints_LT3763;
+
+// Placeholder — LeetCode 3763: Maximum Total Sum With Threshold Constraints
 
 class Solution {
 }

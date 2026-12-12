@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1985: Find the Kth Largest Integer in the Array
-// Heap / General
+package Heap.H_OrderStatistics.AK_FindTheKthLargestIntegerInTheArray_LT1985;
+
+// Placeholder — LeetCode 1985: Find The Kth Largest Integer In The Array
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3321: Find X-Sum of All K-Long Subarrays II
-// Heap / General
+package Heap.J_AdvancedHeapApplications.BE_FindXSumOfAllKLongSubarraysII_LT3321;
+
+// Placeholder — LeetCode 3321: Find XSum Of All KLong Subarrays II
 
 class Solution {
 }

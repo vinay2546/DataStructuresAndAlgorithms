@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3422: Minimum Operations to Make Subarray Elements Equal
-// Heap / General
+package Heap.H_OrderStatistics.AF_MinimumOperationsToMakeSubarrayElementsEqual_LT3422;
+
+// Placeholder — LeetCode 3422: Minimum Operations To Make Subarray Elements Equal
 
 class Solution {
 }
