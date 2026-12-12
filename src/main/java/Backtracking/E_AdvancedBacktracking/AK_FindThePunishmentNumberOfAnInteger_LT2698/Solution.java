@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2698: Find the Punishment Number of an Integer
-// Backtracking / General
+package Backtracking.E_AdvancedBacktracking.AK_FindThePunishmentNumberOfAnInteger_LT2698;
+
+// Placeholder — LeetCode 2698: Find The Punishment Number Of An Integer
 
 class Solution {
 }

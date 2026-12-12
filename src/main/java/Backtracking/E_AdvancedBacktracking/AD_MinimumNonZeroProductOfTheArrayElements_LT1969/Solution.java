@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1969: Minimum Non-Zero Product of the Array Elements
-// Backtracking / General
+package Backtracking.E_AdvancedBacktracking.AD_MinimumNonZeroProductOfTheArrayElements_LT1969;
+
+// Placeholder — LeetCode 1969: Minimum Non Zero Product Of The Array Elements
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3566: Partition Array into Two Equal Product Subsets
-// Backtracking / General
+package Backtracking.A_Fundamentals.AF_PartitionArrayIntoTwoEqualProductSubsets_LT3566;
+
+// Placeholder — LeetCode 3566: Partition Array Into Two Equal Product Subsets
 
 class Solution {
 }

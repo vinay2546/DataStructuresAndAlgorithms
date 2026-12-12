@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1986: Minimum Number of Work Sessions to Finish the Tasks
-// Backtracking / General
+package Backtracking.E_AdvancedBacktracking.AE_MinimumNumberOfWorkSessionsToFinishTheTasks_LT1986;
+
+// Placeholder — LeetCode 1986: Minimum Number Of Work Sessions To Finish The Tasks
 
 class Solution {
 }
