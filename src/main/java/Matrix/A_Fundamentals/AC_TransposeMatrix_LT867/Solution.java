@@ -1,4 +1,4 @@
-package Matrix.Fundamentals.AC_TransposeMatrix_LT867;
+package Matrix.A_Fundamentals.AC_TransposeMatrix_LT867;
 
 // Placeholder — LeetCode 867: TransposeMatrix
 
