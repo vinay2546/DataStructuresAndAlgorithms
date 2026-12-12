@@ -1,4 +1,4 @@
-package Heap.TopK.AB_TopKFrequentWords_LT692;
+package Heap.B_TopK.AB_TopKFrequentWords_LT692;
 
 // Placeholder — LeetCode 692: TopKFrequentWords
 
