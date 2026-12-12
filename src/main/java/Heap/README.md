@@ -14,6 +14,6 @@ Categorized learning roadmap following Arrays naming.
 - [F_PriorityQueueScheduling](F_PriorityQueueScheduling/README.md) — 14 problems
 - [G_StreamingAndMedian](G_StreamingAndMedian/README.md) — 6 problems
 - [H_OrderStatistics](H_OrderStatistics/README.md) — 43 problems
-- [J_HeapBasedGreedy](J_HeapBasedGreedy/README.md) — 4 problems
-- [K_AdvancedHeapApplications](K_AdvancedHeapApplications/README.md) — 60 problems
+- [I_HeapBasedGreedy](I_HeapBasedGreedy/README.md) — 4 problems
+- [J_AdvancedHeapApplications](J_AdvancedHeapApplications/README.md) — 60 problems
 
