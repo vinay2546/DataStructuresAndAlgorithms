@@ -1,6 +1,0 @@
-package DynamicProgramming.M_SchedulingAndPathOptimization.AJ_MaximumSubarraySumAfterMultiplier_LT3976;
-
-// Placeholder — LeetCode 3976: Maximum Subarray Sum After Multiplier
-
-class Solution {
-}
