@@ -26,8 +26,8 @@ This tracker is generated recursively. Update the **Status** field in an individ
 | Problem | LeetCode # | Status |
 |---|---:|---|
 | [Implement Trie Prefix Tree — 208](AA_ImplementTriePrefixTree_LT208/README.md) | #208 | ⬜ Not Started |
-| [Replace Words — 648](AC_ReplaceWords_LT648/README.md) | #648 | ⬜ Not Started |
-| [Implement Trie IIPrefix Tree — 1804](BQJ_ImplementTrieIIPrefixTree_LT1804/README.md) | #1804 | ⬜ Not Started |
+| [Replace Words — 648](AB_ReplaceWords_LT648/README.md) | #648 | ⬜ Not Started |
+| [Implement Trie IIPrefix Tree — 1804](AC_ImplementTrieIIPrefixTree_LT1804/README.md) | #1804 | ⬜ Not Started |
 
 <sub>Counts are problem-folder placements, not unique LeetCode IDs. Intentional duplicates are counted wherever they appear.</sub>
 <!-- PROBLEM_TRACKER:END -->
