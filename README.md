@@ -19,9 +19,11 @@ Build the project with Maven. The hierarchical progress tracker is generated aut
 <!-- PROBLEM_TRACKER:START -->
 ## DSA Progress Overview
 
-**75 / 8438 problem placements solved (0.9%)**
+**75 / 4219 problem placements solved (1.8%)**
 
-🟩 Solved: 75 · 🟨 In Progress: 0 · ⬜ Not Started: 8363
+**Unique problems solved:** 71 (distinct LeetCode IDs)
+
+🟩 Solved: 75 · 🟨 In Progress: 0 · ⬜ Not Started: 4144
 
 | Top-level Directory | Total | Solved | In Progress | Not Started | Completion |
 |---|---:|---:|---:|---:|---:|
