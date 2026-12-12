@@ -1,0 +1,6 @@
+package Math.G_AdvancedMath.EA_EvenNumberOfKnightMoves_LT3996;
+
+// Placeholder — LeetCode 3996: Even Number Of Knight Moves
+
+class Solution {
+}
