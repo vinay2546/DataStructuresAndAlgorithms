@@ -1,6 +1,0 @@
-# RemoveAllAdjacentDuplicatesInStringII — 1209
-
-**Data Structure:** Stack  
-**Pattern:** Simulation  
-**LeetCode:** #1209  
-**Status:** Placeholder
