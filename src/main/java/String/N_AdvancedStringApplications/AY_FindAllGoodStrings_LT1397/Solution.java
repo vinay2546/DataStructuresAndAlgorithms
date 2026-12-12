@@ -1,5 +1,6 @@
+package String.N_AdvancedStringApplications.AY_FindAllGoodStrings_LT1397;
+
 // Placeholder — LeetCode 1397: Find All Good Strings
-// String / General
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3800: Minimum Cost to Make Two Binary Strings Equal
-// String / General
+package String.L_LexicographicAndSorting.AP_MinimumCostToMakeTwoBinaryStringsEqual_LT3800;
+
+// Placeholder — LeetCode 3800: Minimum Cost To Make Two Binary Strings Equal
 
 class Solution {
 }

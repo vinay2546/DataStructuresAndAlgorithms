@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2575: Find the Divisibility Array of a String
-// String / General
+package String.N_AdvancedStringApplications.CJ_FindTheDivisibilityArrayOfAString_LT2575;
+
+// Placeholder — LeetCode 2575: Find The Divisibility Array Of AString
 
 class Solution {
 }

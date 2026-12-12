@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1234: Replace the Substring for Balanced String
-// String / General
+package String.H_StringManipulation.AP_ReplaceTheSubstringForBalancedString_LT1234;
+
+// Placeholder — LeetCode 1234: Replace The Substring For Balanced String
 
 class Solution {
 }

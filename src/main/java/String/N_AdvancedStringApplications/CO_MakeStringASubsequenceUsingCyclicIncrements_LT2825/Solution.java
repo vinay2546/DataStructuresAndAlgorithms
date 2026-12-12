@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2825: Make String a Subsequence Using Cyclic Increments
-// String / General
+package String.N_AdvancedStringApplications.CO_MakeStringASubsequenceUsingCyclicIncrements_LT2825;
+
+// Placeholder — LeetCode 2825: Make String ASubsequence Using Cyclic Increments
 
 class Solution {
 }

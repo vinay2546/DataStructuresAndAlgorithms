@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3675: Minimum Operations to Transform String
-// String / General
+package String.H_StringManipulation.BL_MinimumOperationsToTransformString_LT3675;
+
+// Placeholder — LeetCode 3675: Minimum Operations To Transform String
 
 class Solution {
 }

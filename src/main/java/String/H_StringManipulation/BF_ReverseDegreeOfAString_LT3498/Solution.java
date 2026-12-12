@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3498: Reverse Degree of a String
-// String / General
+package String.H_StringManipulation.BF_ReverseDegreeOfAString_LT3498;
+
+// Placeholder — LeetCode 3498: Reverse Degree Of AString
 
 class Solution {
 }

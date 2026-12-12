@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2255: Count Prefixes of a Given String
-// String / General
+package String.I_PatternMatching.AZ_CountPrefixesOfAGivenString_LT2255;
+
+// Placeholder — LeetCode 2255: Count Prefixes Of AGiven String
 
 class Solution {
 }

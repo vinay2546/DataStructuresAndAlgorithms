@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2024: Maximize the Confusion of an Exam
-// String / General
+package String.N_AdvancedStringApplications.BW_MaximizeTheConfusionOfAnExam_LT2024;
+
+// Placeholder — LeetCode 2024: Maximize The Confusion Of An Exam
 
 class Solution {
 }

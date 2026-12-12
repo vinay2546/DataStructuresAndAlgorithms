@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2147: Number of Ways to Divide a Long Corridor
-// String / General
+package String.K_CountingAndFrequency.AZ_NumberOfWaysToDivideALongCorridor_LT2147;
+
+// Placeholder — LeetCode 2147: Number Of Ways To Divide ALong Corridor
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3343: Count Number of Balanced Permutations
-// String / General
+package String.K_CountingAndFrequency.AX_CountNumberOfBalancedPermutations_LT3343;
+
+// Placeholder — LeetCode 3343: Count Number Of Balanced Permutations
 
 class Solution {
 }

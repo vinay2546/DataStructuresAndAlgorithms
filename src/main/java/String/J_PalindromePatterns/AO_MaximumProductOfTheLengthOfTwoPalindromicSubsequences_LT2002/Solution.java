@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2002: Maximum Product of the Length of Two Palindromic Subsequences
-// String / General
+package String.J_PalindromePatterns.AO_MaximumProductOfTheLengthOfTwoPalindromicSubsequences_LT2002;
+
+// Placeholder — LeetCode 2002: Maximum Product Of The Length Of Two Palindromic Subsequences
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2042: Check if Numbers Are Ascending in a Sentence
-// String / General
+package String.M_EncodingAndParsing.AH_CheckIfNumbersAreAscendingInASentence_LT2042;
+
+// Placeholder — LeetCode 2042: Check If Numbers Are Ascending In ASentence
 
 class Solution {
 }

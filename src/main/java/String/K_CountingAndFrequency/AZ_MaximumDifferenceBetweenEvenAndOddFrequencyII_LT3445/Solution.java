@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3445: Maximum Difference Between Even and Odd Frequency II
-// String / General
+package String.K_CountingAndFrequency.AZ_MaximumDifferenceBetweenEvenAndOddFrequencyII_LT3445;
+
+// Placeholder — LeetCode 3445: Maximum Difference Between Even And Odd Frequency II
 
 class Solution {
 }

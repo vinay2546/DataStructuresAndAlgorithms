@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1904: The Number of Full Rounds You Have Played
-// String / General
+package String.K_CountingAndFrequency.AU_TheNumberOfFullRoundsYouHavePlayed_LT1904;
+
+// Placeholder — LeetCode 1904: The Number Of Full Rounds You Have Played
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 843: Guess the Word
-// String / General
+package String.N_AdvancedStringApplications.AK_GuessTheWord_LT843;
+
+// Placeholder — LeetCode 843: Guess The Word
 
 class Solution {
 }

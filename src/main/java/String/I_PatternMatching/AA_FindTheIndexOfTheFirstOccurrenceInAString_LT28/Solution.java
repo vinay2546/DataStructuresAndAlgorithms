@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 28: Find the Index of the First Occurrence in a String
-// String / General
+package String.I_PatternMatching.AA_FindTheIndexOfTheFirstOccurrenceInAString_LT28;
+
+// Placeholder — LeetCode 28: Find The Index Of The First Occurrence In AString
 
 class Solution {
 }

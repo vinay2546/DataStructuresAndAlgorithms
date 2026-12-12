@@ -1,5 +1,6 @@
+package String.L_LexicographicAndSorting.AD_MinimumWindowSubsequence_LT727;
+
 // Placeholder — LeetCode 727: Minimum Window Subsequence
-// String / General
 
 class Solution {
 }

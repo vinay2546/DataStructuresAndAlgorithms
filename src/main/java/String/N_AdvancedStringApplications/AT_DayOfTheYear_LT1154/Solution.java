@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1154: Day of the Year
-// String / General
+package String.N_AdvancedStringApplications.AT_DayOfTheYear_LT1154;
+
+// Placeholder — LeetCode 1154: Day Of The Year
 
 class Solution {
 }

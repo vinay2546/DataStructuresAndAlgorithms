@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3228: Maximum Number of Operations to Move Ones to the End
-// String / General
+package String.H_StringManipulation.BA_MaximumNumberOfOperationsToMoveOnesToTheEnd_LT3228;
+
+// Placeholder — LeetCode 3228: Maximum Number Of Operations To Move Ones To The End
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2414: Length of the Longest Alphabetical Continuous Substring
-// String / General
+package String.I_PatternMatching.AA_LengthOfTheLongestAlphabeticalContinuousSubstring_LT2414;
+
+// Placeholder — LeetCode 2414: Length Of The Longest Alphabetical Continuous Substring
 
 class Solution {
 }

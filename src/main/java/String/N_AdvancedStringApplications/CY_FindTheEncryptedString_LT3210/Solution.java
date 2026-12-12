@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3210: Find the Encrypted String
-// String / General
+package String.N_AdvancedStringApplications.CY_FindTheEncryptedString_LT3210;
+
+// Placeholder — LeetCode 3210: Find The Encrypted String
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1576: Replace All ?'s to Avoid Consecutive Repeating Characters
-// String / General
+package String.H_StringManipulation.AV_ReplaceAllSToAvoidConsecutiveRepeatingCharacters_LT1576;
+
+// Placeholder — LeetCode 1576: Replace All STo Avoid Consecutive Repeating Characters
 
 class Solution {
 }
