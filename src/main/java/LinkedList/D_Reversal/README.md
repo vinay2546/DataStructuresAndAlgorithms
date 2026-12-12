@@ -29,8 +29,8 @@ This tracker is generated recursively. Update the **Status** field in an individ
 | [Reverse Linked List II — 92](AB_ReverseLinkedListII_LT92/README.md) | #92 | ⬜ Not Started |
 | [Reverse Nodes In KGroup — 25](AC_ReverseNodesInKGroup_LT25/README.md) | #25 | ⬜ Not Started |
 | [Swap Nodes In Pairs — 24](AD_SwapNodesInPairs_LT24/README.md) | #24 | ⬜ Not Started |
-| [Print Immutable Linked List In Reverse — 1265](AVQ_PrintImmutableLinkedListInReverse_LT1265/README.md) | #1265 | ⬜ Not Started |
-| [Reverse Nodes In Even Length Groups — 2074](CAT_ReverseNodesInEvenLengthGroups_LT2074/README.md) | #2074 | ⬜ Not Started |
+| [Print Immutable Linked List In Reverse — 1265](AE_PrintImmutableLinkedListInReverse_LT1265/README.md) | #1265 | ⬜ Not Started |
+| [Reverse Nodes In Even Length Groups — 2074](AF_ReverseNodesInEvenLengthGroups_LT2074/README.md) | #2074 | ⬜ Not Started |
 
 <sub>Counts are problem-folder placements, not unique LeetCode IDs. Intentional duplicates are counted wherever they appear.</sub>
 <!-- PROBLEM_TRACKER:END -->

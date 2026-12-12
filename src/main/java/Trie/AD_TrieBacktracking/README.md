@@ -27,10 +27,10 @@ This tracker is generated recursively. Update the **Status** field in an individ
 |---|---:|---|
 | [Word Search II — 212](AA_WordSearchII_LT212/README.md) | #212 | ⬜ Not Started |
 | [Word Search — 79](AB_WordSearch_LT79/README.md) | #79 | ⬜ Not Started |
-| [Bold Words In String — 758](ACD_BoldWordsInString_LT758/README.md) | #758 | ⬜ Not Started |
-| [Index Pairs Of AString — 1065](ANY_IndexPairsOfAString_LT1065/README.md) | #1065 | ⬜ Not Started |
-| [Number Of Valid Words For Each Puzzle — 1178](ASH_NumberOfValidWordsForEachPuzzle_LT1178/README.md) | #1178 | ⬜ Not Started |
-| [Add Bold Tag In String — 616](WR_AddBoldTagInString_LT616/README.md) | #616 | ⬜ Not Started |
+| [Bold Words In String — 758](AC_BoldWordsInString_LT758/README.md) | #758 | ⬜ Not Started |
+| [Index Pairs Of AString — 1065](AD_IndexPairsOfAString_LT1065/README.md) | #1065 | ⬜ Not Started |
+| [Number Of Valid Words For Each Puzzle — 1178](AE_NumberOfValidWordsForEachPuzzle_LT1178/README.md) | #1178 | ⬜ Not Started |
+| [Add Bold Tag In String — 616](AF_AddBoldTagInString_LT616/README.md) | #616 | ⬜ Not Started |
 
 <sub>Counts are problem-folder placements, not unique LeetCode IDs. Intentional duplicates are counted wherever they appear.</sub>
 <!-- PROBLEM_TRACKER:END -->
