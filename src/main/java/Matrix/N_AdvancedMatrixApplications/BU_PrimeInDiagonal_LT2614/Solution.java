@@ -1,5 +1,6 @@
+package Matrix.N_AdvancedMatrixApplications.BU_PrimeInDiagonal_LT2614;
+
 // Placeholder — LeetCode 2614: Prime In Diagonal
-// Matrix / General
 
 class Solution {
 }

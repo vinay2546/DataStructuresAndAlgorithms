@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1632: Rank Transform of a Matrix
-// Matrix / General
+package Matrix.J_MatrixSearchingAndSorting.AE_RankTransformOfAMatrix_LT1632;
+
+// Placeholder — LeetCode 1632: Rank Transform Of AMatrix
 
 class Solution {
 }

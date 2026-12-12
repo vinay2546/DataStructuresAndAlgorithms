@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3898: Find the Degree of Each Vertex
-// Matrix / General
+package Matrix.N_AdvancedMatrixApplications.DM_FindTheDegreeOfEachVertex_LT3898;
+
+// Placeholder — LeetCode 3898: Find The Degree Of Each Vertex
 
 class Solution {
 }

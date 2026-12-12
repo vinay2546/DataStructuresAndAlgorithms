@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1391: Check if There is a Valid Path in a Grid
-// Matrix / General
+package Matrix.H_GridTraversalAndPaths.AX_CheckIfThereIsAValidPathInAGrid_LT1391;
+
+// Placeholder — LeetCode 1391: Check If There Is AValid Path In AGrid
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2133: Check if Every Row and Column Contains All Numbers
-// Matrix / General
+package Matrix.N_AdvancedMatrixApplications.BE_CheckIfEveryRowAndColumnContainsAllNumbers_LT2133;
+
+// Placeholder — LeetCode 2133: Check If Every Row And Column Contains All Numbers
 
 class Solution {
 }

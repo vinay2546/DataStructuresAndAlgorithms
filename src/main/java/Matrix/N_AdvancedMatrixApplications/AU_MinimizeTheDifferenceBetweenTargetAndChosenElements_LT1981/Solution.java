@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1981: Minimize the Difference Between Target and Chosen Elements
-// Matrix / General
+package Matrix.N_AdvancedMatrixApplications.AU_MinimizeTheDifferenceBetweenTargetAndChosenElements_LT1981;
+
+// Placeholder — LeetCode 1981: Minimize The Difference Between Target And Chosen Elements
 
 class Solution {
 }

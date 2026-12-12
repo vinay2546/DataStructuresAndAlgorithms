@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3797: Count Routes to Climb a Rectangular Grid
-// Matrix / General
+package Matrix.N_AdvancedMatrixApplications.DJ_CountRoutesToClimbARectangularGrid_LT3797;
+
+// Placeholder — LeetCode 3797: Count Routes To Climb ARectangular Grid
 
 class Solution {
 }

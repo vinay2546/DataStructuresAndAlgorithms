@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3459: Length of Longest V-Shaped Diagonal Segment
-// Matrix / General
+package Matrix.H_GridTraversalAndPaths.AV_LengthOfLongestVShapedDiagonalSegment_LT3459;
+
+// Placeholder — LeetCode 3459: Length Of Longest VShaped Diagonal Segment
 
 class Solution {
 }

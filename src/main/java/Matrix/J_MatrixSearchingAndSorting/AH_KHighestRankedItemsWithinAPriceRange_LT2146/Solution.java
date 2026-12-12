@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2146: K Highest Ranked Items Within a Price Range
-// Matrix / General
+package Matrix.J_MatrixSearchingAndSorting.AH_KHighestRankedItemsWithinAPriceRange_LT2146;
+
+// Placeholder — LeetCode 2146: KHighest Ranked Items Within APrice Range
 
 class Solution {
 }

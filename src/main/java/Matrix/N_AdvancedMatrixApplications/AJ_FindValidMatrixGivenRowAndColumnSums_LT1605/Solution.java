@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1605: Find Valid Matrix Given Row and Column Sums
-// Matrix / General
+package Matrix.N_AdvancedMatrixApplications.AJ_FindValidMatrixGivenRowAndColumnSums_LT1605;
+
+// Placeholder — LeetCode 1605: Find Valid Matrix Given Row And Column Sums
 
 class Solution {
 }

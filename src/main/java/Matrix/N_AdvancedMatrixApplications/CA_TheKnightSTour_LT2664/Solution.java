@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2664: The Knight’s Tour
-// Matrix / General
+package Matrix.N_AdvancedMatrixApplications.CA_TheKnightSTour_LT2664;
+
+// Placeholder — LeetCode 2664: The Knight STour
 
 class Solution {
 }

@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 827: Making A Large Island
-// Matrix / General
+package Matrix.H_GridTraversalAndPaths.AJ_MakingALargeIsland_LT827;
+
+// Placeholder — LeetCode 827: Making ALarge Island
 
 class Solution {
 }

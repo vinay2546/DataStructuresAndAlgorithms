@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 419: Battleships in a Board
-// Matrix / General
+package Matrix.N_AdvancedMatrixApplications.AD_BattleshipsInABoard_LT419;
+
+// Placeholder — LeetCode 419: Battleships In ABoard
 
 class Solution {
 }

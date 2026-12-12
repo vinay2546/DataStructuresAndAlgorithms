@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3142: Check if Grid Satisfies Conditions
-// Matrix / General
+package Matrix.N_AdvancedMatrixApplications.CQ_CheckIfGridSatisfiesConditions_LT3142;
+
+// Placeholder — LeetCode 3142: Check If Grid Satisfies Conditions
 
 class Solution {
 }

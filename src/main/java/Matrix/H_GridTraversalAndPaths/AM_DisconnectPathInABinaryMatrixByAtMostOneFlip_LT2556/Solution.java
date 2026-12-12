@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2556: Disconnect Path in a Binary Matrix by at Most One Flip
-// Matrix / General
+package Matrix.H_GridTraversalAndPaths.AM_DisconnectPathInABinaryMatrixByAtMostOneFlip_LT2556;
+
+// Placeholder — LeetCode 2556: Disconnect Path In ABinary Matrix By At Most One Flip
 
 class Solution {
 }

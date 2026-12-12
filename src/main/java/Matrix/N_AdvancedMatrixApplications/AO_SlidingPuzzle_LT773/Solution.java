@@ -1,5 +1,6 @@
+package Matrix.N_AdvancedMatrixApplications.AO_SlidingPuzzle_LT773;
+
 // Placeholder — LeetCode 773: Sliding Puzzle
-// Matrix / General
 
 class Solution {
 }

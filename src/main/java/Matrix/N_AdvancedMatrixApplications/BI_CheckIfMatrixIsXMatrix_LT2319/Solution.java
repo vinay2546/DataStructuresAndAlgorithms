@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2319: Check if Matrix Is X-Matrix
-// Matrix / General
+package Matrix.N_AdvancedMatrixApplications.BI_CheckIfMatrixIsXMatrix_LT2319;
+
+// Placeholder — LeetCode 2319: Check If Matrix Is XMatrix
 
 class Solution {
 }

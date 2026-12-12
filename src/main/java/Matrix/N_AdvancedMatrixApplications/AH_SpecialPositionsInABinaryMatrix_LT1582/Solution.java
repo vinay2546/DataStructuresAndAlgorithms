@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1582: Special Positions in a Binary Matrix
-// Matrix / General
+package Matrix.N_AdvancedMatrixApplications.AH_SpecialPositionsInABinaryMatrix_LT1582;
+
+// Placeholder — LeetCode 1582: Special Positions In ABinary Matrix
 
 class Solution {
 }

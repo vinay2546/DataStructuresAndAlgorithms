@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2812: Find the Safest Path in a Grid
-// Matrix / General
+package Matrix.H_GridTraversalAndPaths.AN_FindTheSafestPathInAGrid_LT2812;
+
+// Placeholder — LeetCode 2812: Find The Safest Path In AGrid
 
 class Solution {
 }

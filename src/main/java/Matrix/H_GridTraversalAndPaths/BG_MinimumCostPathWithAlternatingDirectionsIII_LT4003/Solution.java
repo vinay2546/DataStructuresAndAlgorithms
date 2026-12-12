@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 4003: Minimum Cost Path with Alternating Directions III
-// Matrix / General
+package Matrix.H_GridTraversalAndPaths.BG_MinimumCostPathWithAlternatingDirectionsIII_LT4003;
+
+// Placeholder — LeetCode 4003: Minimum Cost Path With Alternating Directions III
 
 class Solution {
 }

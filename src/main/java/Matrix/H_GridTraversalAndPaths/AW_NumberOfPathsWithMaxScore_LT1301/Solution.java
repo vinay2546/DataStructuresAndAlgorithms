@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1301: Number of Paths with Max Score
-// Matrix / General
+package Matrix.H_GridTraversalAndPaths.AW_NumberOfPathsWithMaxScore_LT1301;
+
+// Placeholder — LeetCode 1301: Number Of Paths With Max Score
 
 class Solution {
 }

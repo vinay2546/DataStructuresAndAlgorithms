@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2125: Number of Laser Beams in a Bank
-// Matrix / General
+package Matrix.N_AdvancedMatrixApplications.BC_NumberOfLaserBeamsInABank_LT2125;
+
+// Placeholder — LeetCode 2125: Number Of Laser Beams In ABank
 
 class Solution {
 }

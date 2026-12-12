@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1253: Reconstruct a 2-Row Binary Matrix
-// Matrix / General
+package Matrix.N_AdvancedMatrixApplications.AY_ReconstructA2RowBinaryMatrix_LT1253;
+
+// Placeholder — LeetCode 1253: Reconstruct A2 Row Binary Matrix
 
 class Solution {
 }

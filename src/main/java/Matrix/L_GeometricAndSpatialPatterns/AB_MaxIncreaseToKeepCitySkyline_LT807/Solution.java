@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 807: Max Increase to Keep City Skyline
-// Matrix / General
+package Matrix.L_GeometricAndSpatialPatterns.AB_MaxIncreaseToKeepCitySkyline_LT807;
+
+// Placeholder — LeetCode 807: Max Increase To Keep City Skyline
 
 class Solution {
 }
