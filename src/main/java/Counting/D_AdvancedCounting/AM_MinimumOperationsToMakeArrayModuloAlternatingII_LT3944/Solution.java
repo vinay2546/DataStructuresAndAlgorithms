@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3944: Minimum Operations to Make Array Modulo Alternating II
-// Counting / General
+package Counting.D_AdvancedCounting.AM_MinimumOperationsToMakeArrayModuloAlternatingII_LT3944;
+
+// Placeholder — LeetCode 3944: Minimum Operations To Make Array Modulo Alternating II
 
 class Solution {
 }

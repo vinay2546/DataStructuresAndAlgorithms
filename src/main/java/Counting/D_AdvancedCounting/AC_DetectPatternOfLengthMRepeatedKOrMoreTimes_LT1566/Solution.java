@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1566: Detect Pattern of Length M Repeated K or More Times
-// Counting / General
+package Counting.D_AdvancedCounting.AC_DetectPatternOfLengthMRepeatedKOrMoreTimes_LT1566;
+
+// Placeholder — LeetCode 1566: Detect Pattern Of Length MRepeated KOr More Times
 
 class Solution {
 }
