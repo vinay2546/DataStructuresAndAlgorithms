@@ -1,4 +1,4 @@
-package Backtracking.E_AdvancedBacktracking.AC_CountGoodNumbers_LT1922;
+package Backtracking.E_AdvancedBacktracking.BC_CountGoodNumbers_LT1922;
 
 // Placeholder — LeetCode 1922: Count Good Numbers
 

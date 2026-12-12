@@ -1,4 +1,4 @@
-package Backtracking.E_AdvancedBacktracking.AL_MaximumStrengthOfAGroup_LT2708;
+package Backtracking.E_AdvancedBacktracking.BL_MaximumStrengthOfAGroup_LT2708;
 
 // Placeholder — LeetCode 2708: Maximum Strength Of AGroup
 

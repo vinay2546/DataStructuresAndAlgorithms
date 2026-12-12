@@ -1,9 +1,8 @@
-# AdvancedBacktracking
+# Advanced Backtracking
 
-**Topic:** Backtracking  
 **Problems:** 40
 
-## Problems
+## Problem catalog
 
 - [PowXN — #50](AA_PowXN_LT50/README.md)
 - [GrayCode — #89](AB_GrayCode_LT89/README.md)
@@ -31,17 +30,17 @@
 - [MinimumOneBitOperationsToMakeIntegersZero — #1611](AX_MinimumOneBitOperationsToMakeIntegersZero_LT1611/README.md)
 - [FindMinimumTimeToFinishAllJobs — #1723](AY_FindMinimumTimeToFinishAllJobs_LT1723/README.md)
 - [ClosestDessertCost — #1774](AZ_ClosestDessertCost_LT1774/README.md)
-- [MaximizeScoreAfterNOperations — #1799](AA_MaximizeScoreAfterNOperations_LT1799/README.md)
-- [MaximizeNumberOfNiceDivisors — #1808](AB_MaximizeNumberOfNiceDivisors_LT1808/README.md)
-- [CountGoodNumbers — #1922](AC_CountGoodNumbers_LT1922/README.md)
-- [MinimumNonZeroProductOfTheArrayElements — #1969](AD_MinimumNonZeroProductOfTheArrayElements_LT1969/README.md)
-- [MinimumNumberOfWorkSessionsToFinishTheTasks — #1986](AE_MinimumNumberOfWorkSessionsToFinishTheTasks_LT1986/README.md)
-- [MaximumGoodPeopleBasedOnStatements — #2151](AF_MaximumGoodPeopleBasedOnStatements_LT2151/README.md)
-- [MaximumSplitOfPositiveEvenIntegers — #2178](AG_MaximumSplitOfPositiveEvenIntegers_LT2178/README.md)
-- [MaximumPointsInAnArcheryCompetition — #2212](AH_MaximumPointsInAnArcheryCompetition_LT2212/README.md)
-- [FairDistributionOfCookies — #2305](AI_FairDistributionOfCookies_LT2305/README.md)
-- [CountCollisionsOfMonkeysOnAPolygon — #2550](AJ_CountCollisionsOfMonkeysOnAPolygon_LT2550/README.md)
-- [FindThePunishmentNumberOfAnInteger — #2698](AK_FindThePunishmentNumberOfAnInteger_LT2698/README.md)
-- [MaximumStrengthOfAGroup — #2708](AL_MaximumStrengthOfAGroup_LT2708/README.md)
-- [BalancedKFactorDecomposition — #3669](AM_BalancedKFactorDecomposition_LT3669/README.md)
-- [LastRemainingIntegerAfterAlternatingDeletionOperations — #3782](AN_LastRemainingIntegerAfterAlternatingDeletionOperations_LT3782/README.md)
+- [MaximizeScoreAfterNOperations — #1799](BA_MaximizeScoreAfterNOperations_LT1799/README.md)
+- [MaximizeNumberOfNiceDivisors — #1808](BB_MaximizeNumberOfNiceDivisors_LT1808/README.md)
+- [CountGoodNumbers — #1922](BC_CountGoodNumbers_LT1922/README.md)
+- [MinimumNonZeroProductOfTheArrayElements — #1969](BD_MinimumNonZeroProductOfTheArrayElements_LT1969/README.md)
+- [MinimumNumberOfWorkSessionsToFinishTheTasks — #1986](BE_MinimumNumberOfWorkSessionsToFinishTheTasks_LT1986/README.md)
+- [MaximumGoodPeopleBasedOnStatements — #2151](BF_MaximumGoodPeopleBasedOnStatements_LT2151/README.md)
+- [MaximumSplitOfPositiveEvenIntegers — #2178](BG_MaximumSplitOfPositiveEvenIntegers_LT2178/README.md)
+- [MaximumPointsInAnArcheryCompetition — #2212](BH_MaximumPointsInAnArcheryCompetition_LT2212/README.md)
+- [FairDistributionOfCookies — #2305](BI_FairDistributionOfCookies_LT2305/README.md)
+- [CountCollisionsOfMonkeysOnAPolygon — #2550](BJ_CountCollisionsOfMonkeysOnAPolygon_LT2550/README.md)
+- [FindThePunishmentNumberOfAnInteger — #2698](BK_FindThePunishmentNumberOfAnInteger_LT2698/README.md)
+- [MaximumStrengthOfAGroup — #2708](BL_MaximumStrengthOfAGroup_LT2708/README.md)
+- [BalancedKFactorDecomposition — #3669](BM_BalancedKFactorDecomposition_LT3669/README.md)
+- [LastRemainingIntegerAfterAlternatingDeletionOperations — #3782](BN_LastRemainingIntegerAfterAlternatingDeletionOperations_LT3782/README.md)
