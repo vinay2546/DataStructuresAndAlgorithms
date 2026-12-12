@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1318: Minimum Flips to Make a OR b Equal to c
-// BitManipulation / General
+package BitManipulation.C_BitwiseArithmetic.AD_MinimumFlipsToMakeAORBEqualToC_LT1318;
+
+// Placeholder — LeetCode 1318: Minimum Flips To Make AORBEqual To C
 
 class Solution {
 }

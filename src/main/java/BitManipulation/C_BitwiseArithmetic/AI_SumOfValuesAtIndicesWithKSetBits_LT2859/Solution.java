@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 2859: Sum of Values at Indices With K Set Bits
-// BitManipulation / General
+package BitManipulation.C_BitwiseArithmetic.AI_SumOfValuesAtIndicesWithKSetBits_LT2859;
+
+// Placeholder — LeetCode 2859: Sum Of Values At Indices With KSet Bits
 
 class Solution {
 }

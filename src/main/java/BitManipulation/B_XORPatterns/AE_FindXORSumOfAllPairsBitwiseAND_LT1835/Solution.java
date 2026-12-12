@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1835: Find XOR Sum of All Pairs Bitwise AND
-// BitManipulation / General
+package BitManipulation.B_XORPatterns.AE_FindXORSumOfAllPairsBitwiseAND_LT1835;
+
+// Placeholder — LeetCode 1835: Find XORSum Of All Pairs Bitwise AND
 
 class Solution {
 }

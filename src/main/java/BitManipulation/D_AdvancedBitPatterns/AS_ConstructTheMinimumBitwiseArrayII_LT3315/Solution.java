@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 3315: Construct the Minimum Bitwise Array II
-// BitManipulation / General
+package BitManipulation.D_AdvancedBitPatterns.AS_ConstructTheMinimumBitwiseArrayII_LT3315;
+
+// Placeholder — LeetCode 3315: Construct The Minimum Bitwise Array II
 
 class Solution {
 }

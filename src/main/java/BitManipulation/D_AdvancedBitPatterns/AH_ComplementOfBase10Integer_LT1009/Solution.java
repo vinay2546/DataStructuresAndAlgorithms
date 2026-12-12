@@ -1,5 +1,6 @@
-// Placeholder — LeetCode 1009: Complement of Base 10 Integer
-// BitManipulation / General
+package BitManipulation.D_AdvancedBitPatterns.AH_ComplementOfBase10Integer_LT1009;
+
+// Placeholder — LeetCode 1009: Complement Of Base10 Integer
 
 class Solution {
 }
