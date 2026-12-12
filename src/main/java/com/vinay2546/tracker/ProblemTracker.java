@@ -188,7 +188,7 @@ public final class ProblemTracker {
 
         String preamble = sectionMatches.isEmpty() ? body : body.substring(0, sectionMatches.get(0).start()).strip();
         Map<String, List<String>> sections = new LinkedHashMap<>();
-        List<ExtraSection> extras = new ArrayList<>();
+        List<String> additionalNotes = new ArrayList<>();
         for (int i = 0; i < sectionMatches.size(); i++) {
             SectionMatch match = sectionMatches.get(i);
             int end = i + 1 < sectionMatches.size() ? sectionMatches.get(i + 1).start() : body.length();
@@ -196,8 +196,14 @@ public final class ProblemTracker {
             String canonical = SECTION_ALIASES.get(match.title().toLowerCase(Locale.ROOT));
             if (canonical != null) {
                 if (!content.isEmpty()) sections.computeIfAbsent(canonical, ignored -> new ArrayList<>()).add(content);
+            } else if ("additional notes".equalsIgnoreCase(match.title())) {
+                // This is our own generated container, not a new custom section.
+                // Earlier tracker versions nested one "### Additional Notes" per build.
+                String notes = content.replaceFirst(
+                        "(?i)\\A(?:###[ \\t]+Additional Notes[ \\t]*(?:\\R[ \\t]*)*)+", "").strip();
+                if (!notes.isEmpty()) additionalNotes.add(notes);
             } else if (!content.isEmpty()) {
-                extras.add(new ExtraSection(match.title(), content));
+                additionalNotes.add("### " + match.title() + "\n\n" + content);
             }
         }
         if (!preamble.isEmpty()) sections.computeIfAbsent("Problem", ignored -> new ArrayList<>()).add(0, preamble);
@@ -220,15 +226,8 @@ public final class ProblemTracker {
                 "## Algorithm", "", algorithm, "",
                 "## Complexity", "", complexity, "",
                 "## Solution", "", solution));
-        if (!extras.isEmpty()) {
-            lines.addAll(List.of("", "## Additional Notes", ""));
-            for (ExtraSection extra : extras) {
-                lines.add("### " + extra.title());
-                lines.add("");
-                lines.add(extra.content());
-                lines.add("");
-            }
-            while (!lines.isEmpty() && lines.get(lines.size() - 1).isEmpty()) lines.remove(lines.size() - 1);
+        if (!additionalNotes.isEmpty()) {
+            lines.addAll(List.of("", "## Additional Notes", "", String.join("\n\n", additionalNotes)));
         }
         String updated = String.join("\n", lines).stripTrailing() + "\n";
         updated = withLineEndings(updated, lineEndingOf(original));
@@ -455,7 +454,6 @@ public final class ProblemTracker {
 
     private record Problem(Path folder, String title, String status) {}
     private record SectionMatch(String title, int start, int end) {}
-    private record ExtraSection(String title, String content) {}
     private record Counts(int total, int solved, int inProgress, int notStarted) {
         static Counts from(List<Problem> problems) {
             int solved = 0, inProgress = 0, notStarted = 0;
