@@ -1,6 +1,5 @@
 # Advanced Patterns
 
-**Topic:** TwoPointers  
 **Problems:** 34
 
 ## Problems
@@ -31,11 +30,11 @@
 - [FindTheIntegerAddedToArrayII — #3132](AX_FindTheIntegerAddedToArrayII_LT3132/README.md)
 - [MinimumAverageOfSmallestAndLargestElements — #3194](AY_MinimumAverageOfSmallestAndLargestElements_LT3194/README.md)
 - [MinimumCostForCuttingCakeI — #3218](AZ_MinimumCostForCuttingCakeI_LT3218/README.md)
-- [MaximumNumberOfMatchingIndicesAfterRightShifts — #3400](AA_MaximumNumberOfMatchingIndicesAfterRightShifts_LT3400/README.md)
-- [MaximumProductOfFirstAndLastElementsOfASubsequence — #3584](AB_MaximumProductOfFirstAndLastElementsOfASubsequence_LT3584/README.md)
-- [SortArrayByAbsoluteValue — #3667](AC_SortArrayByAbsoluteValue_LT3667/README.md)
-- [SubsequenceSumAfterCappingElements — #3685](AD_SubsequenceSumAfterCappingElements_LT3685/README.md)
-- [MaximumCaloriesBurntFromJumps — #3730](AE_MaximumCaloriesBurntFromJumps_LT3730/README.md)
-- [LexicographicallySmallestNegatedPermutationThatSumsToTarget — #3752](AF_LexicographicallySmallestNegatedPermutationThatSumsToTarget_LT3752/README.md)
-- [AggregateTwoTimeSeries — #4001](AG_AggregateTwoTimeSeries_LT4001/README.md)
-- [MinimumTotalPriceAfterApplyingDiscounts — #4014](AH_MinimumTotalPriceAfterApplyingDiscounts_LT4014/README.md)
+- [MaximumNumberOfMatchingIndicesAfterRightShifts — #3400](BA_MaximumNumberOfMatchingIndicesAfterRightShifts_LT3400/README.md)
+- [MaximumProductOfFirstAndLastElementsOfASubsequence — #3584](BB_MaximumProductOfFirstAndLastElementsOfASubsequence_LT3584/README.md)
+- [SortArrayByAbsoluteValue — #3667](BC_SortArrayByAbsoluteValue_LT3667/README.md)
+- [SubsequenceSumAfterCappingElements — #3685](BD_SubsequenceSumAfterCappingElements_LT3685/README.md)
+- [MaximumCaloriesBurntFromJumps — #3730](BE_MaximumCaloriesBurntFromJumps_LT3730/README.md)
+- [LexicographicallySmallestNegatedPermutationThatSumsToTarget — #3752](BF_LexicographicallySmallestNegatedPermutationThatSumsToTarget_LT3752/README.md)
+- [AggregateTwoTimeSeries — #4001](BG_AggregateTwoTimeSeries_LT4001/README.md)
+- [MinimumTotalPriceAfterApplyingDiscounts — #4014](BH_MinimumTotalPriceAfterApplyingDiscounts_LT4014/README.md)
