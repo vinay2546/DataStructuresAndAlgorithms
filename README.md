@@ -1,44 +1,44 @@
 # Data Structures and Algorithms
 
-Java-based Data Structures and Algorithms solutions, organized by data structure.
+## Overview
 
-## Data Structures
-
-| Data Structure | Status |
-|---|:---:|
-| [Array](src/main/java/Array/README.md) | ⬜ |
-| [LinkedList](src/main/java/LinkedList/README.md) | ⬜ |
-| [Stack](src/main/java/Stack/README.md) | ⬜ |
-| [Queue](src/main/java/Queue/README.md) | ⬜ |
-| [HashMap](src/main/java/HashMap/README.md) | ⬜ |
-| [HashSet](src/main/java/HashSet/README.md) | ⬜ |
-| [Tree](src/main/java/Tree/README.md) | 🟡 |
-| [Heap](src/main/java/Heap/README.md) | ⬜ |
-| [Graph](src/main/java/Graph/README.md) | ⬜ |
-| [Trie](src/main/java/Trie/README.md) | ⬜ |
-| [String](src/main/java/String/README.md) | ⬜ |
-| [Matrix](src/main/java/Matrix/README.md) | ⬜ |
+A Java-based collection of data structure and algorithm concepts, patterns, and problem solutions.
 
 ## Repository Structure
 
-The first package layer represents the data structure.
+Topics are organized by data structure, followed by categories and individual problem folders.
 
-    src/main/java/
-    ├── Array/
-    ├── LinkedList/
-    ├── Stack/
-    ├── Queue/
-    ├── HashMap/
-    ├── HashSet/
-    ├── Tree/
-    ├── Heap/
-    ├── Graph/
-    ├── Trie/
-    ├── String/
-    └── Matrix/
+## Build
 
-Each data structure maintains its own README and solution organization.
+Run Maven clean package from the repository root to compile the solutions and refresh progress trackers.
 
-## Java Version
+## Getting Started
 
-Java 17 is the baseline.
+Build the project with Maven. The hierarchical progress tracker is generated automatically below.
+
+<!-- PROBLEM_TRACKER:START -->
+## DSA Progress Overview
+
+**69 / 2314 problem placements solved (3.0%)**
+
+🟩 Solved: 69 · 🟨 In Progress: 0 · ⬜ Not Started: 2245
+
+| Top-level Directory | Total | Solved | In Progress | Not Started | Completion |
+|---|---:|---:|---:|---:|---:|
+| [Array](src/main/java/Array/README.md) | 351 | 25 | 0 | 326 | 7.1% |
+| [Graph](src/main/java/Graph/README.md) | 233 | 0 | 0 | 233 | 0.0% |
+| [HashMap](src/main/java/HashMap/README.md) | 25 | 0 | 0 | 25 | 0.0% |
+| [HashSet](src/main/java/HashSet/README.md) | 17 | 0 | 0 | 17 | 0.0% |
+| [Heap](src/main/java/Heap/README.md) | 21 | 0 | 0 | 21 | 0.0% |
+| [LinkedList](src/main/java/LinkedList/README.md) | 71 | 0 | 0 | 71 | 0.0% |
+| [Matrix](src/main/java/Matrix/README.md) | 33 | 0 | 0 | 33 | 0.0% |
+| [Queue](src/main/java/Queue/README.md) | 16 | 0 | 0 | 16 | 0.0% |
+| [Stack](src/main/java/Stack/README.md) | 21 | 0 | 0 | 21 | 0.0% |
+| [String](src/main/java/String/README.md) | 33 | 0 | 0 | 33 | 0.0% |
+| [Tree](src/main/java/Tree/README.md) | 275 | 44 | 0 | 231 | 16.0% |
+| [Trie](src/main/java/Trie/README.md) | 61 | 0 | 0 | 61 | 0.0% |
+
+<sub>Counts are problem-folder placements, not unique LeetCode IDs. Intentional duplicates are counted wherever they appear.</sub>
+
+The individual problem README is the source of truth. Allowed statuses: Not Started, In Progress, Solved. Missing READMEs, legacy Placeholder values, and unknown statuses count as Not Started.
+<!-- PROBLEM_TRACKER:END -->
