@@ -3,7 +3,7 @@
 **Data Structure:** Array  
 **Pattern:** InPlaceManipulation  
 **LeetCode:** #27  
-**Status:** Not Started
+**Status:** Solved
 
 ## Problem
 

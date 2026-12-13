@@ -3,7 +3,7 @@
 **Data Structure:** Linked List  
 **Pattern:** Fundamentals  
 **LeetCode:** #1290  
-**Status:** Not Started
+**Status:** Solved
 
 ## Problem
 

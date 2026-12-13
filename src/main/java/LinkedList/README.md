@@ -15,9 +15,9 @@ Add learning notes or references relevant to this section.
 <!-- PROBLEM_TRACKER:START -->
 ## Progress Overview — LinkedList
 
-**0 / 71 problem placements solved (0.0%)**
+**1 / 71 problem placements solved (1.4%)**
 
-🟩 Solved: 0 · 🟨 In Progress: 0 · ⬜ Not Started: 71
+🟩 Solved: 1 · 🟨 In Progress: 0 · ⬜ Not Started: 70
 
 This tracker is generated recursively. Update the **Status** field in an individual problem README.
 
@@ -25,7 +25,7 @@ This tracker is generated recursively. Update the **Status** field in an individ
 
 | Directory | Total | Solved | In Progress | Not Started | Completion |
 |---|---:|---:|---:|---:|---:|
-| [A_Fundamentals](A_Fundamentals/README.md) | 7 | 0 | 0 | 7 | 0.0% |
+| [A_Fundamentals](A_Fundamentals/README.md) | 7 | 1 | 0 | 6 | 14.3% |
 | [B_TwoPointers](B_TwoPointers/README.md) | 10 | 0 | 0 | 10 | 0.0% |
 | [C_InsertionAndDeletion](C_InsertionAndDeletion/README.md) | 8 | 0 | 0 | 8 | 0.0% |
 | [D_Reversal](D_Reversal/README.md) | 6 | 0 | 0 | 6 | 0.0% |

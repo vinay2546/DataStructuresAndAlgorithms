@@ -15,9 +15,9 @@ Add learning notes or references relevant to this section.
 <!-- PROBLEM_TRACKER:START -->
 ## Progress Overview — java
 
-**77 / 4219 problem placements solved (1.8%)**
+**83 / 4219 problem placements solved (2.0%)**
 
-🟩 Solved: 77 · 🟨 In Progress: 0 · ⬜ Not Started: 4142
+🟩 Solved: 83 · 🟨 In Progress: 0 · ⬜ Not Started: 4136
 
 This tracker is generated recursively. Update the **Status** field in an individual problem README.
 
@@ -26,7 +26,7 @@ This tracker is generated recursively. Update the **Status** field in an individ
 | Directory | Total | Solved | In Progress | Not Started | Completion |
 |---|---:|---:|---:|---:|---:|
 | [Algorithms](Algorithms/README.md) | 22 | 0 | 0 | 22 | 0.0% |
-| [Array](Array/README.md) | 351 | 33 | 0 | 318 | 9.4% |
+| [Array](Array/README.md) | 351 | 38 | 0 | 313 | 10.8% |
 | [Backtracking](Backtracking/README.md) | 52 | 0 | 0 | 52 | 0.0% |
 | [BinarySearch](BinarySearch/README.md) | 178 | 0 | 0 | 178 | 0.0% |
 | [BitManipulation](BitManipulation/README.md) | 63 | 0 | 0 | 63 | 0.0% |
@@ -42,7 +42,7 @@ This tracker is generated recursively. Update the **Status** field in an individ
 | [HashSet](HashSet/README.md) | 17 | 0 | 0 | 17 | 0.0% |
 | [Heap](Heap/README.md) | 148 | 0 | 0 | 148 | 0.0% |
 | [JavaScript](JavaScript/README.md) | 67 | 0 | 0 | 67 | 0.0% |
-| [LinkedList](LinkedList/README.md) | 71 | 0 | 0 | 71 | 0.0% |
+| [LinkedList](LinkedList/README.md) | 71 | 1 | 0 | 70 | 1.4% |
 | [Math](Math/README.md) | 199 | 0 | 0 | 199 | 0.0% |
 | [Matrix](Matrix/README.md) | 278 | 0 | 0 | 278 | 0.0% |
 | [Pandas](Pandas/README.md) | 15 | 0 | 0 | 15 | 0.0% |

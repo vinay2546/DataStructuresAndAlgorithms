@@ -7,9 +7,9 @@ Array problems grouped under **InPlaceManipulation**.
 <!-- PROBLEM_TRACKER:START -->
 ## Progress Overview — D_InPlaceManipulation
 
-**0 / 15 problem placements solved (0.0%)**
+**5 / 15 problem placements solved (33.3%)**
 
-🟩 Solved: 0 · 🟨 In Progress: 0 · ⬜ Not Started: 15
+🟩 Solved: 5 · 🟨 In Progress: 0 · ⬜ Not Started: 10
 
 This tracker is generated recursively. Update the **Status** field in an individual problem README.
 
@@ -17,11 +17,11 @@ This tracker is generated recursively. Update the **Status** field in an individ
 
 | Problem | LeetCode # | Status |
 |---|---:|---|
-| [Remove Duplicates From Sorted Array — 26](AA_RemoveDuplicatesFromSortedArray_LT26/README.md) | #26 | ⬜ Not Started |
-| [Remove Duplicates From Sorted Array II — 80](AB_RemoveDuplicatesFromSortedArrayII_LT80/README.md) | #80 | ⬜ Not Started |
-| [Remove Element — 27](AC_RemoveElement_LT27/README.md) | #27 | ⬜ Not Started |
-| [Move Zeroes — 283](AD_MoveZeroes_LT283/README.md) | #283 | ⬜ Not Started |
-| [Rotate Array — 189](AE_RotateArray_LT189/README.md) | #189 | ⬜ Not Started |
+| [Remove Duplicates From Sorted Array — 26](AA_RemoveDuplicatesFromSortedArray_LT26/README.md) | #26 | 🟩 Solved |
+| [Remove Duplicates From Sorted Array II — 80](AB_RemoveDuplicatesFromSortedArrayII_LT80/README.md) | #80 | 🟩 Solved |
+| [Remove Element — 27](AC_RemoveElement_LT27/README.md) | #27 | 🟩 Solved |
+| [Move Zeroes — 283](AD_MoveZeroes_LT283/README.md) | #283 | 🟩 Solved |
+| [Rotate Array — 189](AE_RotateArray_LT189/README.md) | #189 | 🟩 Solved |
 | [Next Permutation — 31](AF_NextPermutation_LT31/README.md) | #31 | ⬜ Not Started |
 | [Sort Colors — 75](AG_SortColors_LT75/README.md) | #75 | ⬜ Not Started |
 | [Duplicate Zeros — 1089](AH_DuplicateZeros_LT1089/README.md) | #1089 | ⬜ Not Started |

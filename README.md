@@ -19,16 +19,16 @@ Build the project with Maven. The hierarchical progress tracker is generated aut
 <!-- PROBLEM_TRACKER:START -->
 ## DSA Progress Overview
 
-**77 / 8438 problem placements solved (0.9%)**
+**83 / 8438 problem placements solved (1.0%)**
 
-**Unique problems solved:** 72 (distinct LeetCode IDs)
+**Unique problems solved:** 77 (distinct LeetCode IDs)
 
-🟩 Solved: 77 · 🟨 In Progress: 0 · ⬜ Not Started: 8361
+🟩 Solved: 83 · 🟨 In Progress: 0 · ⬜ Not Started: 8355
 
 | Top-level Directory | Total | Solved | In Progress | Not Started | Completion |
 |---|---:|---:|---:|---:|---:|
 | [Algorithms](src/main/java/Algorithms/README.md) | 22 | 0 | 0 | 22 | 0.0% |
-| [Array](src/main/java/Array/README.md) | 351 | 33 | 0 | 318 | 9.4% |
+| [Array](src/main/java/Array/README.md) | 351 | 38 | 0 | 313 | 10.8% |
 | [Backtracking](src/main/java/Backtracking/README.md) | 52 | 0 | 0 | 52 | 0.0% |
 | [BinarySearch](src/main/java/BinarySearch/README.md) | 178 | 0 | 0 | 178 | 0.0% |
 | [BitManipulation](src/main/java/BitManipulation/README.md) | 63 | 0 | 0 | 63 | 0.0% |
@@ -44,7 +44,7 @@ Build the project with Maven. The hierarchical progress tracker is generated aut
 | [HashSet](src/main/java/HashSet/README.md) | 17 | 0 | 0 | 17 | 0.0% |
 | [Heap](src/main/java/Heap/README.md) | 148 | 0 | 0 | 148 | 0.0% |
 | [JavaScript](src/main/java/JavaScript/README.md) | 67 | 0 | 0 | 67 | 0.0% |
-| [LinkedList](src/main/java/LinkedList/README.md) | 71 | 0 | 0 | 71 | 0.0% |
+| [LinkedList](src/main/java/LinkedList/README.md) | 71 | 1 | 0 | 70 | 1.4% |
 | [Math](src/main/java/Math/README.md) | 199 | 0 | 0 | 199 | 0.0% |
 | [Matrix](src/main/java/Matrix/README.md) | 278 | 0 | 0 | 278 | 0.0% |
 | [Pandas](src/main/java/Pandas/README.md) | 15 | 0 | 0 | 15 | 0.0% |
